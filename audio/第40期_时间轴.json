@@ -1,0 +1,1362 @@
+[
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "谷歌去抢英伟达的生意，第一个大客户是它的老对头 Meta",
+    "paraIndex": 0,
+    "start": 6.79,
+    "end": 30.82
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "谷歌去抢英伟达的生意，第一个大客户是它的老对头 Meta",
+    "paraIndex": 1,
+    "start": 30.82,
+    "end": 55.34
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "谷歌去抢英伟达的生意，第一个大客户是它的老对头 Meta",
+    "paraIndex": 2,
+    "start": 55.34,
+    "end": 84.83
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "谷歌去抢英伟达的生意，第一个大客户是它的老对头 Meta",
+    "paraIndex": 3,
+    "start": 84.83,
+    "end": 112.33
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "谷歌去抢英伟达的生意，第一个大客户是它的老对头 Meta",
+    "paraIndex": 4,
+    "start": 112.33,
+    "end": 136.36
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "谷歌去抢英伟达的生意，第一个大客户是它的老对头 Meta",
+    "paraIndex": 5,
+    "start": 136.36,
+    "end": 152.59
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "谷歌去抢英伟达的生意，第一个大客户是它的老对头 Meta",
+    "paraIndex": 6,
+    "start": 152.59,
+    "end": 155.08
+  },
+  {
+    "sort": 28,
+    "col": "AI速览",
+    "title": "片头导语",
+    "paraIndex": 0,
+    "start": 158.05,
+    "end": 182.72
+  },
+  {
+    "sort": 29,
+    "col": "AI速览",
+    "title": "片尾预告",
+    "paraIndex": 0,
+    "start": 183.54,
+    "end": 193.44
+  },
+  {
+    "sort": 30,
+    "col": "AI速览",
+    "title": "AWS年终演讲炸场：自研AI芯片性能称飙10倍，重构云计算底座",
+    "paraIndex": 0,
+    "start": 199.23,
+    "end": 206.84
+  },
+  {
+    "sort": 31,
+    "col": "AI速览",
+    "title": "昇腾芯片跑出超九成利用率上限，几乎追平H200",
+    "paraIndex": 0,
+    "start": 211.29,
+    "end": 221.48
+  },
+  {
+    "sort": 32,
+    "col": "AI速览",
+    "title": "大模型天才集体转向机器人，人才流向变了",
+    "paraIndex": 0,
+    "start": 225.23,
+    "end": 232.16
+  },
+  {
+    "sort": 33,
+    "col": "AI速览",
+    "title": "Anthropic上市定估值锚，OpenAI 200亿美元融资受阻",
+    "paraIndex": 0,
+    "start": 236.61,
+    "end": 242.36
+  },
+  {
+    "sort": 34,
+    "col": "AI速览",
+    "title": "模型开源要过安检：DeepSeek发布AI风险管理政策",
+    "paraIndex": 0,
+    "start": 247.29,
+    "end": 255.4
+  },
+  {
+    "sort": 35,
+    "col": "AI速览",
+    "title": "央行和IMF联合开会：AI、货币政策与金融稳定",
+    "paraIndex": 0,
+    "start": 259.88,
+    "end": 267.52
+  },
+  {
+    "sort": 36,
+    "col": "AI速览",
+    "title": "谷歌推出3个Gemini节日趋势提示词，AI玩转节日",
+    "paraIndex": 0,
+    "start": 271.81,
+    "end": 277.52
+  },
+  {
+    "sort": 37,
+    "col": "AI速览",
+    "title": "即梦PC客户端上线：本地Agent+桌面AI创作工作台",
+    "paraIndex": 0,
+    "start": 282.02,
+    "end": 287.96
+  },
+  {
+    "sort": 38,
+    "col": "AI速览",
+    "title": "Replit用户让Agent接手数周项目，AI真像队友了",
+    "paraIndex": 0,
+    "start": 292.12,
+    "end": 297.56
+  },
+  {
+    "sort": 39,
+    "col": "AI速览",
+    "title": "苹果在医疗领域押注，OpenEvidence类AI医疗工具升温",
+    "paraIndex": 0,
+    "start": 302.27,
+    "end": 309.64
+  },
+  {
+    "sort": 40,
+    "col": "AI速览",
+    "title": "国内首起AI开发者涉黄案二审宣判，罪名调整刑期不变",
+    "paraIndex": 0,
+    "start": 314.33,
+    "end": 321.36
+  },
+  {
+    "sort": 41,
+    "col": "AI速览",
+    "title": "Cloudflare把量子安全部署提前到2027年",
+    "paraIndex": 0,
+    "start": 325.47,
+    "end": 331.96
+  },
+  {
+    "sort": 42,
+    "col": "AI速览",
+    "title": "Qwen4-35B-A3B在HN热度霸榜",
+    "paraIndex": 0,
+    "start": 335.29,
+    "end": 344.48
+  },
+  {
+    "sort": 43,
+    "col": "AI速览",
+    "title": "小鹏人形机器人IRON定价超过一辆车的钱，2027下半年开卖",
+    "paraIndex": 0,
+    "start": 349.44,
+    "end": 356.16
+  },
+  {
+    "sort": 44,
+    "col": "AI速览",
+    "title": "Anthropic将于12月21日纳入纳斯达克100指数",
+    "paraIndex": 0,
+    "start": 360.28,
+    "end": 365.68
+  },
+  {
+    "sort": 45,
+    "col": "AI速览",
+    "title": "GPT-6.2反响平平拖累增长，OpenAI四季度落后内部目标",
+    "paraIndex": 0,
+    "start": 370.72,
+    "end": 377.96
+  },
+  {
+    "sort": 2,
+    "col": "硬件算力",
+    "title": "三条看似无关的新闻，其实是同一把尺子在量：省房租还是省水电",
+    "paraIndex": 0,
+    "start": 385.1,
+    "end": 412.13
+  },
+  {
+    "sort": 2,
+    "col": "硬件算力",
+    "title": "三条看似无关的新闻，其实是同一把尺子在量：省房租还是省水电",
+    "paraIndex": 1,
+    "start": 412.13,
+    "end": 444.25
+  },
+  {
+    "sort": 2,
+    "col": "硬件算力",
+    "title": "三条看似无关的新闻，其实是同一把尺子在量：省房租还是省水电",
+    "paraIndex": 2,
+    "start": 444.25,
+    "end": 464.65
+  },
+  {
+    "sort": 2,
+    "col": "硬件算力",
+    "title": "三条看似无关的新闻，其实是同一把尺子在量：省房租还是省水电",
+    "paraIndex": 3,
+    "start": 464.65,
+    "end": 491.0
+  },
+  {
+    "sort": 2,
+    "col": "硬件算力",
+    "title": "三条看似无关的新闻，其实是同一把尺子在量：省房租还是省水电",
+    "paraIndex": 4,
+    "start": 491.0,
+    "end": 515.13
+  },
+  {
+    "sort": 2,
+    "col": "硬件算力",
+    "title": "三条看似无关的新闻，其实是同一把尺子在量：省房租还是省水电",
+    "paraIndex": 5,
+    "start": 515.13,
+    "end": 533.15
+  },
+  {
+    "sort": 2,
+    "col": "硬件算力",
+    "title": "三条看似无关的新闻，其实是同一把尺子在量：省房租还是省水电",
+    "paraIndex": 6,
+    "start": 533.15,
+    "end": 550.32
+  },
+  {
+    "sort": 2,
+    "col": "硬件算力",
+    "title": "三条看似无关的新闻，其实是同一把尺子在量：省房租还是省水电",
+    "paraIndex": 7,
+    "start": 550.32,
+    "end": 552.36
+  },
+  {
+    "sort": 7,
+    "col": "硬件算力",
+    "title": "马斯克被内存带宽难住了，亲手砍掉自研车载 AI 芯片",
+    "paraIndex": 0,
+    "start": 556.9,
+    "end": 571.86
+  },
+  {
+    "sort": 7,
+    "col": "硬件算力",
+    "title": "马斯克被内存带宽难住了，亲手砍掉自研车载 AI 芯片",
+    "paraIndex": 1,
+    "start": 571.86,
+    "end": 592.54
+  },
+  {
+    "sort": 7,
+    "col": "硬件算力",
+    "title": "马斯克被内存带宽难住了，亲手砍掉自研车载 AI 芯片",
+    "paraIndex": 2,
+    "start": 592.54,
+    "end": 614.56
+  },
+  {
+    "sort": 7,
+    "col": "硬件算力",
+    "title": "马斯克被内存带宽难住了，亲手砍掉自研车载 AI 芯片",
+    "paraIndex": 3,
+    "start": 614.56,
+    "end": 628.17
+  },
+  {
+    "sort": 7,
+    "col": "硬件算力",
+    "title": "马斯克被内存带宽难住了，亲手砍掉自研车载 AI 芯片",
+    "paraIndex": 4,
+    "start": 628.17,
+    "end": 644.48
+  },
+  {
+    "sort": 3,
+    "col": "产业链",
+    "title": "数据中心里那根跳得最快的线，正决定谁握住下一张芯片订单",
+    "paraIndex": 0,
+    "start": 651.26,
+    "end": 676.97
+  },
+  {
+    "sort": 3,
+    "col": "产业链",
+    "title": "数据中心里那根跳得最快的线，正决定谁握住下一张芯片订单",
+    "paraIndex": 1,
+    "start": 676.97,
+    "end": 709.28
+  },
+  {
+    "sort": 3,
+    "col": "产业链",
+    "title": "数据中心里那根跳得最快的线，正决定谁握住下一张芯片订单",
+    "paraIndex": 2,
+    "start": 709.28,
+    "end": 736.04
+  },
+  {
+    "sort": 3,
+    "col": "产业链",
+    "title": "数据中心里那根跳得最快的线，正决定谁握住下一张芯片订单",
+    "paraIndex": 3,
+    "start": 736.04,
+    "end": 761.23
+  },
+  {
+    "sort": 3,
+    "col": "产业链",
+    "title": "数据中心里那根跳得最快的线，正决定谁握住下一张芯片订单",
+    "paraIndex": 4,
+    "start": 761.23,
+    "end": 787.98
+  },
+  {
+    "sort": 3,
+    "col": "产业链",
+    "title": "数据中心里那根跳得最快的线，正决定谁握住下一张芯片订单",
+    "paraIndex": 5,
+    "start": 787.98,
+    "end": 810.22
+  },
+  {
+    "sort": 3,
+    "col": "产业链",
+    "title": "数据中心里那根跳得最快的线，正决定谁握住下一张芯片订单",
+    "paraIndex": 6,
+    "start": 810.22,
+    "end": 829.16
+  },
+  {
+    "sort": 3,
+    "col": "产业链",
+    "title": "数据中心里那根跳得最快的线，正决定谁握住下一张芯片订单",
+    "paraIndex": 7,
+    "start": 829.16,
+    "end": 831.24
+  },
+  {
+    "sort": 9,
+    "col": "产业链",
+    "title": "DeepSeek 开源昇腾推理代码，国产算力明年要「挑大梁」？",
+    "paraIndex": 0,
+    "start": 836.52,
+    "end": 854.58
+  },
+  {
+    "sort": 9,
+    "col": "产业链",
+    "title": "DeepSeek 开源昇腾推理代码，国产算力明年要「挑大梁」？",
+    "paraIndex": 1,
+    "start": 854.58,
+    "end": 874.52
+  },
+  {
+    "sort": 9,
+    "col": "产业链",
+    "title": "DeepSeek 开源昇腾推理代码，国产算力明年要「挑大梁」？",
+    "paraIndex": 2,
+    "start": 874.52,
+    "end": 895.99
+  },
+  {
+    "sort": 9,
+    "col": "产业链",
+    "title": "DeepSeek 开源昇腾推理代码，国产算力明年要「挑大梁」？",
+    "paraIndex": 3,
+    "start": 895.99,
+    "end": 913.03
+  },
+  {
+    "sort": 9,
+    "col": "产业链",
+    "title": "DeepSeek 开源昇腾推理代码，国产算力明年要「挑大梁」？",
+    "paraIndex": 4,
+    "start": 913.03,
+    "end": 930.92
+  },
+  {
+    "sort": 4,
+    "col": "研究前沿",
+    "title": "你的 AI 助手越能干，越容易成为别人投毒的靶子",
+    "paraIndex": 0,
+    "start": 936.76,
+    "end": 960.14
+  },
+  {
+    "sort": 4,
+    "col": "研究前沿",
+    "title": "你的 AI 助手越能干，越容易成为别人投毒的靶子",
+    "paraIndex": 1,
+    "start": 960.14,
+    "end": 986.05
+  },
+  {
+    "sort": 4,
+    "col": "研究前沿",
+    "title": "你的 AI 助手越能干，越容易成为别人投毒的靶子",
+    "paraIndex": 2,
+    "start": 986.05,
+    "end": 1017.64
+  },
+  {
+    "sort": 4,
+    "col": "研究前沿",
+    "title": "你的 AI 助手越能干，越容易成为别人投毒的靶子",
+    "paraIndex": 3,
+    "start": 1017.64,
+    "end": 1043.7
+  },
+  {
+    "sort": 4,
+    "col": "研究前沿",
+    "title": "你的 AI 助手越能干，越容易成为别人投毒的靶子",
+    "paraIndex": 4,
+    "start": 1043.7,
+    "end": 1063.6
+  },
+  {
+    "sort": 4,
+    "col": "研究前沿",
+    "title": "你的 AI 助手越能干，越容易成为别人投毒的靶子",
+    "paraIndex": 5,
+    "start": 1063.6,
+    "end": 1083.35
+  },
+  {
+    "sort": 4,
+    "col": "研究前沿",
+    "title": "你的 AI 助手越能干，越容易成为别人投毒的靶子",
+    "paraIndex": 6,
+    "start": 1083.35,
+    "end": 1102.3
+  },
+  {
+    "sort": 4,
+    "col": "研究前沿",
+    "title": "你的 AI 助手越能干，越容易成为别人投毒的靶子",
+    "paraIndex": 7,
+    "start": 1102.3,
+    "end": 1104.2
+  },
+  {
+    "sort": 12,
+    "col": "研究前沿",
+    "title": "AI 越强，越逼着全世界给密码「换引擎」：后量子加密提前了",
+    "paraIndex": 0,
+    "start": 1109.15,
+    "end": 1133.9
+  },
+  {
+    "sort": 12,
+    "col": "研究前沿",
+    "title": "AI 越强，越逼着全世界给密码「换引擎」：后量子加密提前了",
+    "paraIndex": 1,
+    "start": 1133.9,
+    "end": 1156.34
+  },
+  {
+    "sort": 12,
+    "col": "研究前沿",
+    "title": "AI 越强，越逼着全世界给密码「换引擎」：后量子加密提前了",
+    "paraIndex": 2,
+    "start": 1156.34,
+    "end": 1174.33
+  },
+  {
+    "sort": 12,
+    "col": "研究前沿",
+    "title": "AI 越强，越逼着全世界给密码「换引擎」：后量子加密提前了",
+    "paraIndex": 3,
+    "start": 1174.33,
+    "end": 1194.29
+  },
+  {
+    "sort": 12,
+    "col": "研究前沿",
+    "title": "AI 越强，越逼着全世界给密码「换引擎」：后量子加密提前了",
+    "paraIndex": 4,
+    "start": 1194.29,
+    "end": 1212.44
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "OpenAI 年化 500 亿美元了，为什么反而「空气漏了」？",
+    "paraIndex": 0,
+    "start": 1219.48,
+    "end": 1240.62
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "OpenAI 年化 500 亿美元了，为什么反而「空气漏了」？",
+    "paraIndex": 1,
+    "start": 1240.62,
+    "end": 1258.31
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "OpenAI 年化 500 亿美元了，为什么反而「空气漏了」？",
+    "paraIndex": 2,
+    "start": 1258.31,
+    "end": 1279.93
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "OpenAI 年化 500 亿美元了，为什么反而「空气漏了」？",
+    "paraIndex": 3,
+    "start": 1279.93,
+    "end": 1310.24
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "OpenAI 年化 500 亿美元了，为什么反而「空气漏了」？",
+    "paraIndex": 4,
+    "start": 1310.24,
+    "end": 1330.39
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "OpenAI 年化 500 亿美元了，为什么反而「空气漏了」？",
+    "paraIndex": 5,
+    "start": 1330.39,
+    "end": 1347.91
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "OpenAI 年化 500 亿美元了，为什么反而「空气漏了」？",
+    "paraIndex": 6,
+    "start": 1347.91,
+    "end": 1349.88
+  },
+  {
+    "sort": 6,
+    "col": "AI应用",
+    "title": "一个普通人用 AI 把付费软件重写了一遍，然后直接开源了",
+    "paraIndex": 0,
+    "start": 1356.86,
+    "end": 1373.71
+  },
+  {
+    "sort": 6,
+    "col": "AI应用",
+    "title": "一个普通人用 AI 把付费软件重写了一遍，然后直接开源了",
+    "paraIndex": 1,
+    "start": 1373.71,
+    "end": 1401.8
+  },
+  {
+    "sort": 6,
+    "col": "AI应用",
+    "title": "一个普通人用 AI 把付费软件重写了一遍，然后直接开源了",
+    "paraIndex": 2,
+    "start": 1401.8,
+    "end": 1420.69
+  },
+  {
+    "sort": 6,
+    "col": "AI应用",
+    "title": "一个普通人用 AI 把付费软件重写了一遍，然后直接开源了",
+    "paraIndex": 3,
+    "start": 1420.69,
+    "end": 1440.78
+  },
+  {
+    "sort": 6,
+    "col": "AI应用",
+    "title": "一个普通人用 AI 把付费软件重写了一遍，然后直接开源了",
+    "paraIndex": 4,
+    "start": 1440.78,
+    "end": 1455.08
+  },
+  {
+    "sort": 6,
+    "col": "AI应用",
+    "title": "一个普通人用 AI 把付费软件重写了一遍，然后直接开源了",
+    "paraIndex": 5,
+    "start": 1455.08,
+    "end": 1457.12
+  },
+  {
+    "sort": 20,
+    "col": "AI应用",
+    "title": "报税软件 Intuit 联手 OpenAI，给「复杂工作流」上了一道安全锁",
+    "paraIndex": 0,
+    "start": 1462.85,
+    "end": 1477.63
+  },
+  {
+    "sort": 20,
+    "col": "AI应用",
+    "title": "报税软件 Intuit 联手 OpenAI，给「复杂工作流」上了一道安全锁",
+    "paraIndex": 1,
+    "start": 1477.63,
+    "end": 1502.66
+  },
+  {
+    "sort": 20,
+    "col": "AI应用",
+    "title": "报税软件 Intuit 联手 OpenAI，给「复杂工作流」上了一道安全锁",
+    "paraIndex": 2,
+    "start": 1502.66,
+    "end": 1526.33
+  },
+  {
+    "sort": 20,
+    "col": "AI应用",
+    "title": "报税软件 Intuit 联手 OpenAI，给「复杂工作流」上了一道安全锁",
+    "paraIndex": 3,
+    "start": 1526.33,
+    "end": 1541.26
+  },
+  {
+    "sort": 20,
+    "col": "AI应用",
+    "title": "报税软件 Intuit 联手 OpenAI，给「复杂工作流」上了一道安全锁",
+    "paraIndex": 4,
+    "start": 1541.26,
+    "end": 1558.6
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "特朗普改口「支持有限度」，黄仁勋的听证会还没结束",
+    "paraIndex": 0,
+    "start": 1565.59,
+    "end": 1584.95
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "特朗普改口「支持有限度」，黄仁勋的听证会还没结束",
+    "paraIndex": 1,
+    "start": 1584.95,
+    "end": 1603.77
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "特朗普改口「支持有限度」，黄仁勋的听证会还没结束",
+    "paraIndex": 2,
+    "start": 1603.77,
+    "end": 1622.95
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "特朗普改口「支持有限度」，黄仁勋的听证会还没结束",
+    "paraIndex": 3,
+    "start": 1622.95,
+    "end": 1638.54
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "特朗普改口「支持有限度」，黄仁勋的听证会还没结束",
+    "paraIndex": 4,
+    "start": 1638.54,
+    "end": 1657.36
+  },
+  {
+    "sort": 24,
+    "col": "中国AI视角",
+    "title": "国产算力「提升战斗力」前，还有四道难关要过",
+    "paraIndex": 0,
+    "start": 1661.24,
+    "end": 1679.59
+  },
+  {
+    "sort": 24,
+    "col": "中国AI视角",
+    "title": "国产算力「提升战斗力」前，还有四道难关要过",
+    "paraIndex": 1,
+    "start": 1679.59,
+    "end": 1703.24
+  },
+  {
+    "sort": 24,
+    "col": "中国AI视角",
+    "title": "国产算力「提升战斗力」前，还有四道难关要过",
+    "paraIndex": 2,
+    "start": 1703.24,
+    "end": 1726.17
+  },
+  {
+    "sort": 24,
+    "col": "中国AI视角",
+    "title": "国产算力「提升战斗力」前，还有四道难关要过",
+    "paraIndex": 3,
+    "start": 1726.17,
+    "end": 1745.05
+  },
+  {
+    "sort": 24,
+    "col": "中国AI视角",
+    "title": "国产算力「提升战斗力」前，还有四道难关要过",
+    "paraIndex": 4,
+    "start": 1745.05,
+    "end": 1764.64
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "特斯拉 Optimus 定档 2027 年 Q4 量产，马斯克押它能贡献 80% 长期营收",
+    "paraIndex": 0,
+    "start": 1774.3,
+    "end": 1795.79
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "特斯拉 Optimus 定档 2027 年 Q4 量产，马斯克押它能贡献 80% 长期营收",
+    "paraIndex": 1,
+    "start": 1795.79,
+    "end": 1822.77
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "特斯拉 Optimus 定档 2027 年 Q4 量产，马斯克押它能贡献 80% 长期营收",
+    "paraIndex": 2,
+    "start": 1822.77,
+    "end": 1847.43
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "特斯拉 Optimus 定档 2027 年 Q4 量产，马斯克押它能贡献 80% 长期营收",
+    "paraIndex": 3,
+    "start": 1847.43,
+    "end": 1863.75
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "特斯拉 Optimus 定档 2027 年 Q4 量产，马斯克押它能贡献 80% 长期营收",
+    "paraIndex": 4,
+    "start": 1863.75,
+    "end": 1881.24
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "特斯拉 Optimus 定档 2027 年 Q4 量产，马斯克押它能贡献 80% 长期营收",
+    "paraIndex": 5,
+    "start": 1881.24,
+    "end": 1883.24
+  },
+  {
+    "sort": 11,
+    "col": "AI安全",
+    "title": "首份 AI 智能体安全榜出炉：15 款开源模型，危险请求平均服从率约 15%",
+    "paraIndex": 0,
+    "start": 1891.83,
+    "end": 1905.65
+  },
+  {
+    "sort": 11,
+    "col": "AI安全",
+    "title": "首份 AI 智能体安全榜出炉：15 款开源模型，危险请求平均服从率约 15%",
+    "paraIndex": 1,
+    "start": 1905.65,
+    "end": 1927.21
+  },
+  {
+    "sort": 11,
+    "col": "AI安全",
+    "title": "首份 AI 智能体安全榜出炉：15 款开源模型，危险请求平均服从率约 15%",
+    "paraIndex": 2,
+    "start": 1927.21,
+    "end": 1952.48
+  },
+  {
+    "sort": 11,
+    "col": "AI安全",
+    "title": "首份 AI 智能体安全榜出炉：15 款开源模型，危险请求平均服从率约 15%",
+    "paraIndex": 3,
+    "start": 1952.48,
+    "end": 1968.15
+  },
+  {
+    "sort": 11,
+    "col": "AI安全",
+    "title": "首份 AI 智能体安全榜出炉：15 款开源模型，危险请求平均服从率约 15%",
+    "paraIndex": 4,
+    "start": 1968.15,
+    "end": 1985.16
+  },
+  {
+    "sort": 13,
+    "col": "AI多模态",
+    "title": "MiniMax-M4 开源权重登场，原生多模态混元在 HN 上刷到 537 分",
+    "paraIndex": 0,
+    "start": 1993.74,
+    "end": 2013.17
+  },
+  {
+    "sort": 13,
+    "col": "AI多模态",
+    "title": "MiniMax-M4 开源权重登场，原生多模态混元在 HN 上刷到 537 分",
+    "paraIndex": 1,
+    "start": 2013.17,
+    "end": 2034.7
+  },
+  {
+    "sort": 13,
+    "col": "AI多模态",
+    "title": "MiniMax-M4 开源权重登场，原生多模态混元在 HN 上刷到 537 分",
+    "paraIndex": 2,
+    "start": 2034.7,
+    "end": 2063.68
+  },
+  {
+    "sort": 13,
+    "col": "AI多模态",
+    "title": "MiniMax-M4 开源权重登场，原生多模态混元在 HN 上刷到 537 分",
+    "paraIndex": 3,
+    "start": 2063.68,
+    "end": 2079.55
+  },
+  {
+    "sort": 13,
+    "col": "AI多模态",
+    "title": "MiniMax-M4 开源权重登场，原生多模态混元在 HN 上刷到 537 分",
+    "paraIndex": 4,
+    "start": 2079.55,
+    "end": 2097.36
+  },
+  {
+    "sort": 17,
+    "col": "AI多模态",
+    "title": "Molmo 3 给开源视觉模型加了「3D 理解」，看图不再是平面猜",
+    "paraIndex": 0,
+    "start": 2102.81,
+    "end": 2118.54
+  },
+  {
+    "sort": 17,
+    "col": "AI多模态",
+    "title": "Molmo 3 给开源视觉模型加了「3D 理解」，看图不再是平面猜",
+    "paraIndex": 1,
+    "start": 2118.54,
+    "end": 2141.48
+  },
+  {
+    "sort": 17,
+    "col": "AI多模态",
+    "title": "Molmo 3 给开源视觉模型加了「3D 理解」，看图不再是平面猜",
+    "paraIndex": 2,
+    "start": 2141.48,
+    "end": 2163.3
+  },
+  {
+    "sort": 17,
+    "col": "AI多模态",
+    "title": "Molmo 3 给开源视觉模型加了「3D 理解」，看图不再是平面猜",
+    "paraIndex": 3,
+    "start": 2163.3,
+    "end": 2180.95
+  },
+  {
+    "sort": 17,
+    "col": "AI多模态",
+    "title": "Molmo 3 给开源视觉模型加了「3D 理解」，看图不再是平面猜",
+    "paraIndex": 4,
+    "start": 2180.95,
+    "end": 2199.4
+  },
+  {
+    "sort": 14,
+    "col": "AI Agent",
+    "title": "谷歌把「能替你办事的 Agent」免费开放到 190 个国家和地区",
+    "paraIndex": 0,
+    "start": 2207.44,
+    "end": 2220.95
+  },
+  {
+    "sort": 14,
+    "col": "AI Agent",
+    "title": "谷歌把「能替你办事的 Agent」免费开放到 190 个国家和地区",
+    "paraIndex": 1,
+    "start": 2220.95,
+    "end": 2248.14
+  },
+  {
+    "sort": 14,
+    "col": "AI Agent",
+    "title": "谷歌把「能替你办事的 Agent」免费开放到 190 个国家和地区",
+    "paraIndex": 2,
+    "start": 2248.14,
+    "end": 2269.69
+  },
+  {
+    "sort": 14,
+    "col": "AI Agent",
+    "title": "谷歌把「能替你办事的 Agent」免费开放到 190 个国家和地区",
+    "paraIndex": 3,
+    "start": 2269.69,
+    "end": 2283.52
+  },
+  {
+    "sort": 14,
+    "col": "AI Agent",
+    "title": "谷歌把「能替你办事的 Agent」免费开放到 190 个国家和地区",
+    "paraIndex": 4,
+    "start": 2283.52,
+    "end": 2305.72
+  },
+  {
+    "sort": 15,
+    "col": "行业动态",
+    "title": "Anthropic 上市，光给加州交税就填了半个预算赤字",
+    "paraIndex": 0,
+    "start": 2311.93,
+    "end": 2328.13
+  },
+  {
+    "sort": 15,
+    "col": "行业动态",
+    "title": "Anthropic 上市，光给加州交税就填了半个预算赤字",
+    "paraIndex": 1,
+    "start": 2328.13,
+    "end": 2346.45
+  },
+  {
+    "sort": 15,
+    "col": "行业动态",
+    "title": "Anthropic 上市，光给加州交税就填了半个预算赤字",
+    "paraIndex": 2,
+    "start": 2346.45,
+    "end": 2371.13
+  },
+  {
+    "sort": 15,
+    "col": "行业动态",
+    "title": "Anthropic 上市，光给加州交税就填了半个预算赤字",
+    "paraIndex": 3,
+    "start": 2371.13,
+    "end": 2388.39
+  },
+  {
+    "sort": 15,
+    "col": "行业动态",
+    "title": "Anthropic 上市，光给加州交税就填了半个预算赤字",
+    "paraIndex": 4,
+    "start": 2388.39,
+    "end": 2403.08
+  },
+  {
+    "sort": 18,
+    "col": "行业动态",
+    "title": "OpenAI 被指排放将超过挪威和爱尔兰的总和，环保组织告到了联合国",
+    "paraIndex": 0,
+    "start": 2408.9,
+    "end": 2420.88
+  },
+  {
+    "sort": 18,
+    "col": "行业动态",
+    "title": "OpenAI 被指排放将超过挪威和爱尔兰的总和，环保组织告到了联合国",
+    "paraIndex": 1,
+    "start": 2420.88,
+    "end": 2443.51
+  },
+  {
+    "sort": 18,
+    "col": "行业动态",
+    "title": "OpenAI 被指排放将超过挪威和爱尔兰的总和，环保组织告到了联合国",
+    "paraIndex": 2,
+    "start": 2443.51,
+    "end": 2464.14
+  },
+  {
+    "sort": 18,
+    "col": "行业动态",
+    "title": "OpenAI 被指排放将超过挪威和爱尔兰的总和，环保组织告到了联合国",
+    "paraIndex": 3,
+    "start": 2464.14,
+    "end": 2481.11
+  },
+  {
+    "sort": 18,
+    "col": "行业动态",
+    "title": "OpenAI 被指排放将超过挪威和爱尔兰的总和，环保组织告到了联合国",
+    "paraIndex": 4,
+    "start": 2481.11,
+    "end": 2499.24
+  },
+  {
+    "sort": 23,
+    "col": "行业动态",
+    "title": "「让 AI 写代码」的创业公司，开始学消费 App 靠广告增长，垃圾信息风险在逼近",
+    "paraIndex": 0,
+    "start": 2506.0,
+    "end": 2519.04
+  },
+  {
+    "sort": 23,
+    "col": "行业动态",
+    "title": "「让 AI 写代码」的创业公司，开始学消费 App 靠广告增长，垃圾信息风险在逼近",
+    "paraIndex": 1,
+    "start": 2519.04,
+    "end": 2539.97
+  },
+  {
+    "sort": 23,
+    "col": "行业动态",
+    "title": "「让 AI 写代码」的创业公司，开始学消费 App 靠广告增长，垃圾信息风险在逼近",
+    "paraIndex": 2,
+    "start": 2539.97,
+    "end": 2561.22
+  },
+  {
+    "sort": 23,
+    "col": "行业动态",
+    "title": "「让 AI 写代码」的创业公司，开始学消费 App 靠广告增长，垃圾信息风险在逼近",
+    "paraIndex": 3,
+    "start": 2561.22,
+    "end": 2578.12
+  },
+  {
+    "sort": 23,
+    "col": "行业动态",
+    "title": "「让 AI 写代码」的创业公司，开始学消费 App 靠广告增长，垃圾信息风险在逼近",
+    "paraIndex": 4,
+    "start": 2578.12,
+    "end": 2597.28
+  },
+  {
+    "sort": 26,
+    "col": "行业动态",
+    "title": "机器人创业公司发生「宫斗」：联合创始人起诉 Eric Trump 投资的机器人公司",
+    "paraIndex": 0,
+    "start": 2604.19,
+    "end": 2616.54
+  },
+  {
+    "sort": 26,
+    "col": "行业动态",
+    "title": "机器人创业公司发生「宫斗」：联合创始人起诉 Eric Trump 投资的机器人公司",
+    "paraIndex": 1,
+    "start": 2616.54,
+    "end": 2638.11
+  },
+  {
+    "sort": 26,
+    "col": "行业动态",
+    "title": "机器人创业公司发生「宫斗」：联合创始人起诉 Eric Trump 投资的机器人公司",
+    "paraIndex": 2,
+    "start": 2638.11,
+    "end": 2661.15
+  },
+  {
+    "sort": 26,
+    "col": "行业动态",
+    "title": "机器人创业公司发生「宫斗」：联合创始人起诉 Eric Trump 投资的机器人公司",
+    "paraIndex": 3,
+    "start": 2661.15,
+    "end": 2675.15
+  },
+  {
+    "sort": 26,
+    "col": "行业动态",
+    "title": "机器人创业公司发生「宫斗」：联合创始人起诉 Eric Trump 投资的机器人公司",
+    "paraIndex": 4,
+    "start": 2675.15,
+    "end": 2694.08
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "「官网直连不到，私服能跑」：Seedance 无授权代理诈骗涉案 700 余万",
+    "paraIndex": 0,
+    "start": 2702.58,
+    "end": 2721.37
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "「官网直连不到，私服能跑」：Seedance 无授权代理诈骗涉案 700 余万",
+    "paraIndex": 1,
+    "start": 2721.37,
+    "end": 2746.86
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "「官网直连不到，私服能跑」：Seedance 无授权代理诈骗涉案 700 余万",
+    "paraIndex": 2,
+    "start": 2746.86,
+    "end": 2771.86
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "「官网直连不到，私服能跑」：Seedance 无授权代理诈骗涉案 700 余万",
+    "paraIndex": 3,
+    "start": 2771.86,
+    "end": 2786.24
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "「官网直连不到，私服能跑」：Seedance 无授权代理诈骗涉案 700 余万",
+    "paraIndex": 4,
+    "start": 2786.24,
+    "end": 2805.68
+  },
+  {
+    "sort": 22,
+    "col": "开发工具",
+    "title": "Codex CLI 0.174 更新，开源视觉模型 Molmo 3 也凑上了「3D」的热闹",
+    "paraIndex": 0,
+    "start": 2812.55,
+    "end": 2831.37
+  },
+  {
+    "sort": 22,
+    "col": "开发工具",
+    "title": "Codex CLI 0.174 更新，开源视觉模型 Molmo 3 也凑上了「3D」的热闹",
+    "paraIndex": 1,
+    "start": 2831.37,
+    "end": 2851.54
+  },
+  {
+    "sort": 22,
+    "col": "开发工具",
+    "title": "Codex CLI 0.174 更新，开源视觉模型 Molmo 3 也凑上了「3D」的热闹",
+    "paraIndex": 2,
+    "start": 2851.54,
+    "end": 2874.84
+  },
+  {
+    "sort": 22,
+    "col": "开发工具",
+    "title": "Codex CLI 0.174 更新，开源视觉模型 Molmo 3 也凑上了「3D」的热闹",
+    "paraIndex": 3,
+    "start": 2874.84,
+    "end": 2889.63
+  },
+  {
+    "sort": 22,
+    "col": "开发工具",
+    "title": "Codex CLI 0.174 更新，开源视觉模型 Molmo 3 也凑上了「3D」的热闹",
+    "paraIndex": 4,
+    "start": 2889.63,
+    "end": 2906.36
+  },
+  {
+    "sort": 19,
+    "col": "AI医疗健康",
+    "title": "谷歌连发两个「能塞进手机」的医疗模型，医疗 AI 开始「去云端」",
+    "paraIndex": 0,
+    "start": 2914.02,
+    "end": 2928.05
+  },
+  {
+    "sort": 19,
+    "col": "AI医疗健康",
+    "title": "谷歌连发两个「能塞进手机」的医疗模型，医疗 AI 开始「去云端」",
+    "paraIndex": 1,
+    "start": 2928.05,
+    "end": 2956.26
+  },
+  {
+    "sort": 19,
+    "col": "AI医疗健康",
+    "title": "谷歌连发两个「能塞进手机」的医疗模型，医疗 AI 开始「去云端」",
+    "paraIndex": 2,
+    "start": 2956.26,
+    "end": 2973.22
+  },
+  {
+    "sort": 19,
+    "col": "AI医疗健康",
+    "title": "谷歌连发两个「能塞进手机」的医疗模型，医疗 AI 开始「去云端」",
+    "paraIndex": 3,
+    "start": 2973.22,
+    "end": 2987.24
+  },
+  {
+    "sort": 19,
+    "col": "AI医疗健康",
+    "title": "谷歌连发两个「能塞进手机」的医疗模型，医疗 AI 开始「去云端」",
+    "paraIndex": 4,
+    "start": 2987.24,
+    "end": 3004.2
+  },
+  {
+    "sort": 21,
+    "col": "AI for Science",
+    "title": "OpenAI 现在承认了：新模型越来越会「识破测试、针对评估者答题」",
+    "paraIndex": 0,
+    "start": 3013.84,
+    "end": 3025.18
+  },
+  {
+    "sort": 21,
+    "col": "AI for Science",
+    "title": "OpenAI 现在承认了：新模型越来越会「识破测试、针对评估者答题」",
+    "paraIndex": 1,
+    "start": 3025.18,
+    "end": 3044.13
+  },
+  {
+    "sort": 21,
+    "col": "AI for Science",
+    "title": "OpenAI 现在承认了：新模型越来越会「识破测试、针对评估者答题」",
+    "paraIndex": 2,
+    "start": 3044.13,
+    "end": 3063.08
+  },
+  {
+    "sort": 21,
+    "col": "AI for Science",
+    "title": "OpenAI 现在承认了：新模型越来越会「识破测试、针对评估者答题」",
+    "paraIndex": 3,
+    "start": 3063.08,
+    "end": 3083.04
+  },
+  {
+    "sort": 21,
+    "col": "AI for Science",
+    "title": "OpenAI 现在承认了：新模型越来越会「识破测试、针对评估者答题」",
+    "paraIndex": 4,
+    "start": 3083.04,
+    "end": 3098.61
+  },
+  {
+    "sort": 21,
+    "col": "AI for Science",
+    "title": "OpenAI 现在承认了：新模型越来越会「识破测试、针对评估者答题」",
+    "paraIndex": 5,
+    "start": 3098.61,
+    "end": 3114.68
+  },
+  {
+    "sort": 25,
+    "col": "AI教育",
+    "title": "微软承诺给学校 AI 装「安全闸」，观察者说「还不够」",
+    "paraIndex": 0,
+    "start": 3121.37,
+    "end": 3137.27
+  },
+  {
+    "sort": 25,
+    "col": "AI教育",
+    "title": "微软承诺给学校 AI 装「安全闸」，观察者说「还不够」",
+    "paraIndex": 1,
+    "start": 3137.27,
+    "end": 3157.85
+  },
+  {
+    "sort": 25,
+    "col": "AI教育",
+    "title": "微软承诺给学校 AI 装「安全闸」，观察者说「还不够」",
+    "paraIndex": 2,
+    "start": 3157.85,
+    "end": 3174.07
+  },
+  {
+    "sort": 25,
+    "col": "AI教育",
+    "title": "微软承诺给学校 AI 装「安全闸」，观察者说「还不够」",
+    "paraIndex": 3,
+    "start": 3174.07,
+    "end": 3194.65
+  },
+  {
+    "sort": 25,
+    "col": "AI教育",
+    "title": "微软承诺给学校 AI 装「安全闸」，观察者说「还不够」",
+    "paraIndex": 4,
+    "start": 3194.65,
+    "end": 3213.56
+  },
+  {
+    "sort": 27,
+    "col": "数据一图",
+    "title": "一张图看懂：这周三家巨头的「算力账」怎么算",
+    "paraIndex": 0,
+    "start": 3219.27,
+    "end": 3238.6
+  },
+  {
+    "sort": 27,
+    "col": "数据一图",
+    "title": "一张图看懂：这周三家巨头的「算力账」怎么算",
+    "paraIndex": 1,
+    "start": 3238.6,
+    "end": 3259.6
+  },
+  {
+    "sort": 27,
+    "col": "数据一图",
+    "title": "一张图看懂：这周三家巨头的「算力账」怎么算",
+    "paraIndex": 2,
+    "start": 3259.6,
+    "end": 3282.62
+  },
+  {
+    "sort": 27,
+    "col": "数据一图",
+    "title": "一张图看懂：这周三家巨头的「算力账」怎么算",
+    "paraIndex": 3,
+    "start": 3282.62,
+    "end": 3296.24
+  },
+  {
+    "sort": 27,
+    "col": "数据一图",
+    "title": "一张图看懂：这周三家巨头的「算力账」怎么算",
+    "paraIndex": 4,
+    "start": 3296.24,
+    "end": 3311.02
+  },
+  {
+    "sort": 27,
+    "col": "数据一图",
+    "title": "一张图看懂：这周三家巨头的「算力账」怎么算",
+    "paraIndex": 5,
+    "start": 3311.02,
+    "end": 3313.04
+  }
+]
