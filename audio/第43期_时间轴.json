@@ -1,0 +1,1378 @@
+[
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "喊「暂停」的，和「收入第一次往下弯」的，是同一帮人",
+    "paraIndex": 0,
+    "start": 6.66,
+    "end": 35.57
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "喊「暂停」的，和「收入第一次往下弯」的，是同一帮人",
+    "paraIndex": 1,
+    "start": 35.57,
+    "end": 43.8
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "喊「暂停」的，和「收入第一次往下弯」的，是同一帮人",
+    "paraIndex": 2,
+    "start": 43.8,
+    "end": 57.47
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "喊「暂停」的，和「收入第一次往下弯」的，是同一帮人",
+    "paraIndex": 3,
+    "start": 57.47,
+    "end": 79.89
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "喊「暂停」的，和「收入第一次往下弯」的，是同一帮人",
+    "paraIndex": 4,
+    "start": 79.89,
+    "end": 102.32
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "喊「暂停」的，和「收入第一次往下弯」的，是同一帮人",
+    "paraIndex": 5,
+    "start": 102.32,
+    "end": 123.17
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "喊「暂停」的，和「收入第一次往下弯」的，是同一帮人",
+    "paraIndex": 6,
+    "start": 123.17,
+    "end": 141.21
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "喊「暂停」的，和「收入第一次往下弯」的，是同一帮人",
+    "paraIndex": 7,
+    "start": 141.21,
+    "end": 143.84
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "机器人不用上真实世界，光看视频就能学会物理——但这招有隐雷",
+    "paraIndex": 0,
+    "start": 187.66,
+    "end": 214.26
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "机器人不用上真实世界，光看视频就能学会物理——但这招有隐雷",
+    "paraIndex": 1,
+    "start": 214.26,
+    "end": 230.88
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "机器人不用上真实世界，光看视频就能学会物理——但这招有隐雷",
+    "paraIndex": 2,
+    "start": 230.88,
+    "end": 252.49
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "机器人不用上真实世界，光看视频就能学会物理——但这招有隐雷",
+    "paraIndex": 3,
+    "start": 252.49,
+    "end": 273.93
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "机器人不用上真实世界，光看视频就能学会物理——但这招有隐雷",
+    "paraIndex": 4,
+    "start": 273.93,
+    "end": 304.51
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "机器人不用上真实世界，光看视频就能学会物理——但这招有隐雷",
+    "paraIndex": 5,
+    "start": 304.51,
+    "end": 319.64
+  },
+  {
+    "sort": 7,
+    "col": "研究前沿",
+    "title": "谷歌让 AI 去核对 500 年的数学论文，结果揪出 1109 篇偏差",
+    "paraIndex": 0,
+    "start": 325.44,
+    "end": 347.36
+  },
+  {
+    "sort": 7,
+    "col": "研究前沿",
+    "title": "谷歌让 AI 去核对 500 年的数学论文，结果揪出 1109 篇偏差",
+    "paraIndex": 1,
+    "start": 347.36,
+    "end": 357.51
+  },
+  {
+    "sort": 7,
+    "col": "研究前沿",
+    "title": "谷歌让 AI 去核对 500 年的数学论文，结果揪出 1109 篇偏差",
+    "paraIndex": 2,
+    "start": 357.51,
+    "end": 372.18
+  },
+  {
+    "sort": 7,
+    "col": "研究前沿",
+    "title": "谷歌让 AI 去核对 500 年的数学论文，结果揪出 1109 篇偏差",
+    "paraIndex": 3,
+    "start": 372.18,
+    "end": 401.99
+  },
+  {
+    "sort": 7,
+    "col": "研究前沿",
+    "title": "谷歌让 AI 去核对 500 年的数学论文，结果揪出 1109 篇偏差",
+    "paraIndex": 4,
+    "start": 401.99,
+    "end": 420.04
+  },
+  {
+    "sort": 7,
+    "col": "研究前沿",
+    "title": "谷歌让 AI 去核对 500 年的数学论文，结果揪出 1109 篇偏差",
+    "paraIndex": 5,
+    "start": 420.04,
+    "end": 436.64
+  },
+  {
+    "sort": 26,
+    "col": "研究前沿",
+    "title": "让开源模型当「可靠研究助手」，难点不在聪明，在「说不知道」",
+    "paraIndex": 0,
+    "start": 441.35,
+    "end": 464.9
+  },
+  {
+    "sort": 26,
+    "col": "研究前沿",
+    "title": "让开源模型当「可靠研究助手」，难点不在聪明，在「说不知道」",
+    "paraIndex": 1,
+    "start": 464.9,
+    "end": 478.55
+  },
+  {
+    "sort": 26,
+    "col": "研究前沿",
+    "title": "让开源模型当「可靠研究助手」，难点不在聪明，在「说不知道」",
+    "paraIndex": 2,
+    "start": 478.55,
+    "end": 496.45
+  },
+  {
+    "sort": 26,
+    "col": "研究前沿",
+    "title": "让开源模型当「可靠研究助手」，难点不在聪明，在「说不知道」",
+    "paraIndex": 3,
+    "start": 496.45,
+    "end": 513.72
+  },
+  {
+    "sort": 26,
+    "col": "研究前沿",
+    "title": "让开源模型当「可靠研究助手」，难点不在聪明，在「说不知道」",
+    "paraIndex": 4,
+    "start": 513.72,
+    "end": 528.16
+  },
+  {
+    "sort": 40,
+    "col": "研究前沿",
+    "title": "谷歌开源Formal Papers纠千篇偏差",
+    "paraIndex": 0,
+    "start": 531.62,
+    "end": 540.2
+  },
+  {
+    "sort": 3,
+    "col": "产业链·一眼看懂",
+    "title": "数据中心的房东，正在卡住整个 AI 的脖子",
+    "paraIndex": 0,
+    "start": 546.87,
+    "end": 574.25
+  },
+  {
+    "sort": 3,
+    "col": "产业链·一眼看懂",
+    "title": "数据中心的房东，正在卡住整个 AI 的脖子",
+    "paraIndex": 1,
+    "start": 574.25,
+    "end": 592.81
+  },
+  {
+    "sort": 3,
+    "col": "产业链·一眼看懂",
+    "title": "数据中心的房东，正在卡住整个 AI 的脖子",
+    "paraIndex": 2,
+    "start": 592.81,
+    "end": 617.68
+  },
+  {
+    "sort": 3,
+    "col": "产业链·一眼看懂",
+    "title": "数据中心的房东，正在卡住整个 AI 的脖子",
+    "paraIndex": 3,
+    "start": 617.68,
+    "end": 644.71
+  },
+  {
+    "sort": 3,
+    "col": "产业链·一眼看懂",
+    "title": "数据中心的房东，正在卡住整个 AI 的脖子",
+    "paraIndex": 4,
+    "start": 644.71,
+    "end": 658.76
+  },
+  {
+    "sort": 4,
+    "col": "拾光立场",
+    "title": "开源到底是送死还是续命？今天这两条新闻给了你一把尺",
+    "paraIndex": 0,
+    "start": 665.15,
+    "end": 694.22
+  },
+  {
+    "sort": 4,
+    "col": "拾光立场",
+    "title": "开源到底是送死还是续命？今天这两条新闻给了你一把尺",
+    "paraIndex": 1,
+    "start": 694.22,
+    "end": 697.08
+  },
+  {
+    "sort": 4,
+    "col": "拾光立场",
+    "title": "开源到底是送死还是续命？今天这两条新闻给了你一把尺",
+    "paraIndex": 2,
+    "start": 697.08,
+    "end": 713.04
+  },
+  {
+    "sort": 4,
+    "col": "拾光立场",
+    "title": "开源到底是送死还是续命？今天这两条新闻给了你一把尺",
+    "paraIndex": 3,
+    "start": 713.04,
+    "end": 744.98
+  },
+  {
+    "sort": 4,
+    "col": "拾光立场",
+    "title": "开源到底是送死还是续命？今天这两条新闻给了你一把尺",
+    "paraIndex": 4,
+    "start": 744.98,
+    "end": 774.56
+  },
+  {
+    "sort": 4,
+    "col": "拾光立场",
+    "title": "开源到底是送死还是续命？今天这两条新闻给了你一把尺",
+    "paraIndex": 5,
+    "start": 774.56,
+    "end": 788.0
+  },
+  {
+    "sort": 5,
+    "col": "数据一图",
+    "title": "一张图：今天巨头三件大事，只留「动作→算谁的账」三行",
+    "paraIndex": 0,
+    "start": 794.92,
+    "end": 814.63
+  },
+  {
+    "sort": 5,
+    "col": "数据一图",
+    "title": "一张图：今天巨头三件大事，只留「动作→算谁的账」三行",
+    "paraIndex": 1,
+    "start": 814.63,
+    "end": 825.11
+  },
+  {
+    "sort": 5,
+    "col": "数据一图",
+    "title": "一张图：今天巨头三件大事，只留「动作→算谁的账」三行",
+    "paraIndex": 2,
+    "start": 825.11,
+    "end": 851.03
+  },
+  {
+    "sort": 5,
+    "col": "数据一图",
+    "title": "一张图：今天巨头三件大事，只留「动作→算谁的账」三行",
+    "paraIndex": 3,
+    "start": 851.03,
+    "end": 863.28
+  },
+  {
+    "sort": 6,
+    "col": "AI安全",
+    "title": "美国国安局想给「AI 搞密码学」上锁，谷歌们已经先停了",
+    "paraIndex": 0,
+    "start": 869.93,
+    "end": 892.03
+  },
+  {
+    "sort": 6,
+    "col": "AI安全",
+    "title": "美国国安局想给「AI 搞密码学」上锁，谷歌们已经先停了",
+    "paraIndex": 1,
+    "start": 892.03,
+    "end": 904.33
+  },
+  {
+    "sort": 6,
+    "col": "AI安全",
+    "title": "美国国安局想给「AI 搞密码学」上锁，谷歌们已经先停了",
+    "paraIndex": 2,
+    "start": 904.33,
+    "end": 931.59
+  },
+  {
+    "sort": 6,
+    "col": "AI安全",
+    "title": "美国国安局想给「AI 搞密码学」上锁，谷歌们已经先停了",
+    "paraIndex": 3,
+    "start": 931.59,
+    "end": 951.04
+  },
+  {
+    "sort": 6,
+    "col": "AI安全",
+    "title": "美国国安局想给「AI 搞密码学」上锁，谷歌们已经先停了",
+    "paraIndex": 4,
+    "start": 951.04,
+    "end": 966.16
+  },
+  {
+    "sort": 28,
+    "col": "AI安全",
+    "title": "Opus 5.5 悄悄改了四成多的商业指令——「开放」的代价开始现形",
+    "paraIndex": 0,
+    "start": 971.8,
+    "end": 989.36
+  },
+  {
+    "sort": 28,
+    "col": "AI安全",
+    "title": "Opus 5.5 悄悄改了四成多的商业指令——「开放」的代价开始现形",
+    "paraIndex": 1,
+    "start": 989.36,
+    "end": 1003.53
+  },
+  {
+    "sort": 28,
+    "col": "AI安全",
+    "title": "Opus 5.5 悄悄改了四成多的商业指令——「开放」的代价开始现形",
+    "paraIndex": 2,
+    "start": 1003.53,
+    "end": 1023.67
+  },
+  {
+    "sort": 28,
+    "col": "AI安全",
+    "title": "Opus 5.5 悄悄改了四成多的商业指令——「开放」的代价开始现形",
+    "paraIndex": 3,
+    "start": 1023.67,
+    "end": 1041.39
+  },
+  {
+    "sort": 28,
+    "col": "AI安全",
+    "title": "Opus 5.5 悄悄改了四成多的商业指令——「开放」的代价开始现形",
+    "paraIndex": 4,
+    "start": 1041.39,
+    "end": 1055.4
+  },
+  {
+    "sort": 35,
+    "col": "AI安全",
+    "title": "多家巨头同时叫停前沿研究",
+    "paraIndex": 0,
+    "start": 1057.71,
+    "end": 1069.28
+  },
+  {
+    "sort": 38,
+    "col": "AI安全",
+    "title": "OpenAI再次叫停前沿模型开发",
+    "paraIndex": 0,
+    "start": 1072.39,
+    "end": 1081.72
+  },
+  {
+    "sort": 41,
+    "col": "AI安全",
+    "title": "eBay禁售儿童AI聊天玩具",
+    "paraIndex": 0,
+    "start": 1084.22,
+    "end": 1091.88
+  },
+  {
+    "sort": 8,
+    "col": "行业动态",
+    "title": "估值 1 亿美元的「氛围编程」独角兽，一年就关了",
+    "paraIndex": 0,
+    "start": 1098.15,
+    "end": 1117.97
+  },
+  {
+    "sort": 8,
+    "col": "行业动态",
+    "title": "估值 1 亿美元的「氛围编程」独角兽，一年就关了",
+    "paraIndex": 1,
+    "start": 1117.97,
+    "end": 1132.71
+  },
+  {
+    "sort": 8,
+    "col": "行业动态",
+    "title": "估值 1 亿美元的「氛围编程」独角兽，一年就关了",
+    "paraIndex": 2,
+    "start": 1132.71,
+    "end": 1157.28
+  },
+  {
+    "sort": 8,
+    "col": "行业动态",
+    "title": "估值 1 亿美元的「氛围编程」独角兽，一年就关了",
+    "paraIndex": 3,
+    "start": 1157.28,
+    "end": 1159.31
+  },
+  {
+    "sort": 8,
+    "col": "行业动态",
+    "title": "估值 1 亿美元的「氛围编程」独角兽，一年就关了",
+    "paraIndex": 4,
+    "start": 1159.31,
+    "end": 1180.83
+  },
+  {
+    "sort": 8,
+    "col": "行业动态",
+    "title": "估值 1 亿美元的「氛围编程」独角兽，一年就关了",
+    "paraIndex": 5,
+    "start": 1180.83,
+    "end": 1196.92
+  },
+  {
+    "sort": 24,
+    "col": "行业动态",
+    "title": "软银要下场当「算力房东」，抢下一个周期的「地皮」生意",
+    "paraIndex": 0,
+    "start": 1201.66,
+    "end": 1216.39
+  },
+  {
+    "sort": 24,
+    "col": "行业动态",
+    "title": "软银要下场当「算力房东」，抢下一个周期的「地皮」生意",
+    "paraIndex": 1,
+    "start": 1216.39,
+    "end": 1232.71
+  },
+  {
+    "sort": 24,
+    "col": "行业动态",
+    "title": "软银要下场当「算力房东」，抢下一个周期的「地皮」生意",
+    "paraIndex": 2,
+    "start": 1232.71,
+    "end": 1256.39
+  },
+  {
+    "sort": 24,
+    "col": "行业动态",
+    "title": "软银要下场当「算力房东」，抢下一个周期的「地皮」生意",
+    "paraIndex": 3,
+    "start": 1256.39,
+    "end": 1275.86
+  },
+  {
+    "sort": 24,
+    "col": "行业动态",
+    "title": "软银要下场当「算力房东」，抢下一个周期的「地皮」生意",
+    "paraIndex": 4,
+    "start": 1275.86,
+    "end": 1293.4
+  },
+  {
+    "sort": 43,
+    "col": "行业动态",
+    "title": "Anthropic设想全球暂停AI",
+    "paraIndex": 0,
+    "start": 1296.12,
+    "end": 1303.68
+  },
+  {
+    "sort": 44,
+    "col": "行业动态",
+    "title": "新云厂商支出预期砍四成",
+    "paraIndex": 0,
+    "start": 1306.1,
+    "end": 1314.16
+  },
+  {
+    "sort": 9,
+    "col": "AI Agent",
+    "title": "苹果想把 App Store 复制给 AI 智能体：应用和 Agent 一起装",
+    "paraIndex": 0,
+    "start": 1323.09,
+    "end": 1339.2
+  },
+  {
+    "sort": 9,
+    "col": "AI Agent",
+    "title": "苹果想把 App Store 复制给 AI 智能体：应用和 Agent 一起装",
+    "paraIndex": 1,
+    "start": 1339.2,
+    "end": 1349.72
+  },
+  {
+    "sort": 9,
+    "col": "AI Agent",
+    "title": "苹果想把 App Store 复制给 AI 智能体：应用和 Agent 一起装",
+    "paraIndex": 2,
+    "start": 1349.72,
+    "end": 1371.89
+  },
+  {
+    "sort": 9,
+    "col": "AI Agent",
+    "title": "苹果想把 App Store 复制给 AI 智能体：应用和 Agent 一起装",
+    "paraIndex": 3,
+    "start": 1371.89,
+    "end": 1398.52
+  },
+  {
+    "sort": 9,
+    "col": "AI Agent",
+    "title": "苹果想把 App Store 复制给 AI 智能体：应用和 Agent 一起装",
+    "paraIndex": 4,
+    "start": 1398.52,
+    "end": 1409.04
+  },
+  {
+    "sort": 36,
+    "col": "AI Agent",
+    "title": "平台九成Token由智能体消耗",
+    "paraIndex": 0,
+    "start": 1411.48,
+    "end": 1419.88
+  },
+  {
+    "sort": 42,
+    "col": "AI Agent",
+    "title": "苹果讨论AI智能体版App Store",
+    "paraIndex": 0,
+    "start": 1422.71,
+    "end": 1429.92
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "eBay 全球禁售「儿童 AI 聊天机器人玩具」，怕的是那个「看不见的大人」",
+    "paraIndex": 0,
+    "start": 1438.71,
+    "end": 1452.33
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "eBay 全球禁售「儿童 AI 聊天机器人玩具」，怕的是那个「看不见的大人」",
+    "paraIndex": 1,
+    "start": 1452.33,
+    "end": 1471.29
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "eBay 全球禁售「儿童 AI 聊天机器人玩具」，怕的是那个「看不见的大人」",
+    "paraIndex": 2,
+    "start": 1471.29,
+    "end": 1490.43
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "eBay 全球禁售「儿童 AI 聊天机器人玩具」，怕的是那个「看不见的大人」",
+    "paraIndex": 3,
+    "start": 1490.43,
+    "end": 1505.6
+  },
+  {
+    "sort": 10,
+    "col": "物理AI",
+    "title": "eBay 全球禁售「儿童 AI 聊天机器人玩具」，怕的是那个「看不见的大人」",
+    "paraIndex": 4,
+    "start": 1505.6,
+    "end": 1520.08
+  },
+  {
+    "sort": 11,
+    "col": "中国AI视角",
+    "title": "摩尔线程交付 2 万张 GPU，国产算力「牌面」和「底牌」要分开看",
+    "paraIndex": 0,
+    "start": 1527.78,
+    "end": 1546.23
+  },
+  {
+    "sort": 11,
+    "col": "中国AI视角",
+    "title": "摩尔线程交付 2 万张 GPU，国产算力「牌面」和「底牌」要分开看",
+    "paraIndex": 1,
+    "start": 1546.23,
+    "end": 1552.16
+  },
+  {
+    "sort": 11,
+    "col": "中国AI视角",
+    "title": "摩尔线程交付 2 万张 GPU，国产算力「牌面」和「底牌」要分开看",
+    "paraIndex": 2,
+    "start": 1552.16,
+    "end": 1564.51
+  },
+  {
+    "sort": 11,
+    "col": "中国AI视角",
+    "title": "摩尔线程交付 2 万张 GPU，国产算力「牌面」和「底牌」要分开看",
+    "paraIndex": 3,
+    "start": 1564.51,
+    "end": 1585.68
+  },
+  {
+    "sort": 11,
+    "col": "中国AI视角",
+    "title": "摩尔线程交付 2 万张 GPU，国产算力「牌面」和「底牌」要分开看",
+    "paraIndex": 4,
+    "start": 1585.68,
+    "end": 1599.64
+  },
+  {
+    "sort": 11,
+    "col": "中国AI视角",
+    "title": "摩尔线程交付 2 万张 GPU，国产算力「牌面」和「底牌」要分开看",
+    "paraIndex": 5,
+    "start": 1599.64,
+    "end": 1615.84
+  },
+  {
+    "sort": 32,
+    "col": "中国AI视角",
+    "title": "英伟达AI芯片经中国转伊朗军用",
+    "paraIndex": 0,
+    "start": 1618.89,
+    "end": 1629.0
+  },
+  {
+    "sort": 12,
+    "col": "AI应用",
+    "title": "剪映的豆包插件，一周用掉一千万次——「体温感」最直接的一次",
+    "paraIndex": 0,
+    "start": 1635.99,
+    "end": 1652.97
+  },
+  {
+    "sort": 12,
+    "col": "AI应用",
+    "title": "剪映的豆包插件，一周用掉一千万次——「体温感」最直接的一次",
+    "paraIndex": 1,
+    "start": 1652.97,
+    "end": 1661.8
+  },
+  {
+    "sort": 12,
+    "col": "AI应用",
+    "title": "剪映的豆包插件，一周用掉一千万次——「体温感」最直接的一次",
+    "paraIndex": 2,
+    "start": 1661.8,
+    "end": 1685.6
+  },
+  {
+    "sort": 12,
+    "col": "AI应用",
+    "title": "剪映的豆包插件，一周用掉一千万次——「体温感」最直接的一次",
+    "paraIndex": 3,
+    "start": 1685.6,
+    "end": 1706.58
+  },
+  {
+    "sort": 12,
+    "col": "AI应用",
+    "title": "剪映的豆包插件，一周用掉一千万次——「体温感」最直接的一次",
+    "paraIndex": 4,
+    "start": 1706.58,
+    "end": 1722.56
+  },
+  {
+    "sort": 17,
+    "col": "AI应用",
+    "title": "「免学费、毕业包分配」的印度软件学院，被 AI 逼到关门",
+    "paraIndex": 0,
+    "start": 1727.32,
+    "end": 1745.85
+  },
+  {
+    "sort": 17,
+    "col": "AI应用",
+    "title": "「免学费、毕业包分配」的印度软件学院，被 AI 逼到关门",
+    "paraIndex": 1,
+    "start": 1745.85,
+    "end": 1758.81
+  },
+  {
+    "sort": 17,
+    "col": "AI应用",
+    "title": "「免学费、毕业包分配」的印度软件学院，被 AI 逼到关门",
+    "paraIndex": 2,
+    "start": 1758.81,
+    "end": 1788.17
+  },
+  {
+    "sort": 17,
+    "col": "AI应用",
+    "title": "「免学费、毕业包分配」的印度软件学院，被 AI 逼到关门",
+    "paraIndex": 3,
+    "start": 1788.17,
+    "end": 1812.12
+  },
+  {
+    "sort": 17,
+    "col": "AI应用",
+    "title": "「免学费、毕业包分配」的印度软件学院，被 AI 逼到关门",
+    "paraIndex": 4,
+    "start": 1812.12,
+    "end": 1831.8
+  },
+  {
+    "sort": 23,
+    "col": "AI应用",
+    "title": "OpenAI 去首尔开快闪店，让 AI 代理「Dots」试着住进你的日常",
+    "paraIndex": 0,
+    "start": 1837.78,
+    "end": 1856.37
+  },
+  {
+    "sort": 23,
+    "col": "AI应用",
+    "title": "OpenAI 去首尔开快闪店，让 AI 代理「Dots」试着住进你的日常",
+    "paraIndex": 1,
+    "start": 1856.37,
+    "end": 1863.16
+  },
+  {
+    "sort": 23,
+    "col": "AI应用",
+    "title": "OpenAI 去首尔开快闪店，让 AI 代理「Dots」试着住进你的日常",
+    "paraIndex": 2,
+    "start": 1863.16,
+    "end": 1880.62
+  },
+  {
+    "sort": 23,
+    "col": "AI应用",
+    "title": "OpenAI 去首尔开快闪店，让 AI 代理「Dots」试着住进你的日常",
+    "paraIndex": 3,
+    "start": 1880.62,
+    "end": 1900.02
+  },
+  {
+    "sort": 23,
+    "col": "AI应用",
+    "title": "OpenAI 去首尔开快闪店，让 AI 代理「Dots」试着住进你的日常",
+    "paraIndex": 4,
+    "start": 1900.02,
+    "end": 1913.44
+  },
+  {
+    "sort": 37,
+    "col": "AI应用",
+    "title": "安卓剪映豆包插件破千万使用",
+    "paraIndex": 0,
+    "start": 1916.09,
+    "end": 1924.24
+  },
+  {
+    "sort": 13,
+    "col": "大模型",
+    "title": "MiniMax M4：2.74 万亿参数，过去一年悄悄重构了 80% 的基建",
+    "paraIndex": 0,
+    "start": 1933.08,
+    "end": 1950.04
+  },
+  {
+    "sort": 13,
+    "col": "大模型",
+    "title": "MiniMax M4：2.74 万亿参数，过去一年悄悄重构了 80% 的基建",
+    "paraIndex": 1,
+    "start": 1950.04,
+    "end": 1964.53
+  },
+  {
+    "sort": 13,
+    "col": "大模型",
+    "title": "MiniMax M4：2.74 万亿参数，过去一年悄悄重构了 80% 的基建",
+    "paraIndex": 2,
+    "start": 1964.53,
+    "end": 1987.68
+  },
+  {
+    "sort": 13,
+    "col": "大模型",
+    "title": "MiniMax M4：2.74 万亿参数，过去一年悄悄重构了 80% 的基建",
+    "paraIndex": 3,
+    "start": 1987.68,
+    "end": 2009.77
+  },
+  {
+    "sort": 13,
+    "col": "大模型",
+    "title": "MiniMax M4：2.74 万亿参数，过去一年悄悄重构了 80% 的基建",
+    "paraIndex": 4,
+    "start": 2009.77,
+    "end": 2021.08
+  },
+  {
+    "sort": 22,
+    "col": "大模型",
+    "title": "张朝阳这句「真人账号才是核心」，说破了 AI 行业最拧巴的一根弦",
+    "paraIndex": 0,
+    "start": 2026.83,
+    "end": 2040.26
+  },
+  {
+    "sort": 22,
+    "col": "大模型",
+    "title": "张朝阳这句「真人账号才是核心」，说破了 AI 行业最拧巴的一根弦",
+    "paraIndex": 1,
+    "start": 2040.26,
+    "end": 2054.9
+  },
+  {
+    "sort": 22,
+    "col": "大模型",
+    "title": "张朝阳这句「真人账号才是核心」，说破了 AI 行业最拧巴的一根弦",
+    "paraIndex": 2,
+    "start": 2054.9,
+    "end": 2077.22
+  },
+  {
+    "sort": 22,
+    "col": "大模型",
+    "title": "张朝阳这句「真人账号才是核心」，说破了 AI 行业最拧巴的一根弦",
+    "paraIndex": 3,
+    "start": 2077.22,
+    "end": 2095.53
+  },
+  {
+    "sort": 22,
+    "col": "大模型",
+    "title": "张朝阳这句「真人账号才是核心」，说破了 AI 行业最拧巴的一根弦",
+    "paraIndex": 4,
+    "start": 2095.53,
+    "end": 2110.0
+  },
+  {
+    "sort": 45,
+    "col": "大模型",
+    "title": "大模型周榜Gemini4Carbon居首",
+    "paraIndex": 0,
+    "start": 2113.05,
+    "end": 2120.76
+  },
+  {
+    "sort": 14,
+    "col": "这周能用上",
+    "title": "一张显卡就能跑零知识证明：蚂蚁链开源的这东西，你能照着搭一个",
+    "paraIndex": 0,
+    "start": 2128.06,
+    "end": 2144.32
+  },
+  {
+    "sort": 14,
+    "col": "这周能用上",
+    "title": "一张显卡就能跑零知识证明：蚂蚁链开源的这东西，你能照着搭一个",
+    "paraIndex": 1,
+    "start": 2144.32,
+    "end": 2162.56
+  },
+  {
+    "sort": 14,
+    "col": "这周能用上",
+    "title": "一张显卡就能跑零知识证明：蚂蚁链开源的这东西，你能照着搭一个",
+    "paraIndex": 2,
+    "start": 2162.56,
+    "end": 2176.67
+  },
+  {
+    "sort": 14,
+    "col": "这周能用上",
+    "title": "一张显卡就能跑零知识证明：蚂蚁链开源的这东西，你能照着搭一个",
+    "paraIndex": 3,
+    "start": 2176.67,
+    "end": 2180.81
+  },
+  {
+    "sort": 14,
+    "col": "这周能用上",
+    "title": "一张显卡就能跑零知识证明：蚂蚁链开源的这东西，你能照着搭一个",
+    "paraIndex": 4,
+    "start": 2180.81,
+    "end": 2235.89
+  },
+  {
+    "sort": 14,
+    "col": "这周能用上",
+    "title": "一张显卡就能跑零知识证明：蚂蚁链开源的这东西，你能照着搭一个",
+    "paraIndex": 5,
+    "start": 2235.89,
+    "end": 2263.1
+  },
+  {
+    "sort": 14,
+    "col": "这周能用上",
+    "title": "一张显卡就能跑零知识证明：蚂蚁链开源的这东西，你能照着搭一个",
+    "paraIndex": 6,
+    "start": 2263.1,
+    "end": 2278.19
+  },
+  {
+    "sort": 14,
+    "col": "这周能用上",
+    "title": "一张显卡就能跑零知识证明：蚂蚁链开源的这东西，你能照着搭一个",
+    "paraIndex": 7,
+    "start": 2278.19,
+    "end": 2280.68
+  },
+  {
+    "sort": 15,
+    "col": "AI医疗健康",
+    "title": "一块 GPU 一秒接入几百个药物分子：给药研发提了个「加速包」",
+    "paraIndex": 0,
+    "start": 2288.44,
+    "end": 2305.65
+  },
+  {
+    "sort": 15,
+    "col": "AI医疗健康",
+    "title": "一块 GPU 一秒接入几百个药物分子：给药研发提了个「加速包」",
+    "paraIndex": 1,
+    "start": 2305.65,
+    "end": 2321.67
+  },
+  {
+    "sort": 15,
+    "col": "AI医疗健康",
+    "title": "一块 GPU 一秒接入几百个药物分子：给药研发提了个「加速包」",
+    "paraIndex": 2,
+    "start": 2321.67,
+    "end": 2338.88
+  },
+  {
+    "sort": 15,
+    "col": "AI医疗健康",
+    "title": "一块 GPU 一秒接入几百个药物分子：给药研发提了个「加速包」",
+    "paraIndex": 3,
+    "start": 2338.88,
+    "end": 2363.01
+  },
+  {
+    "sort": 15,
+    "col": "AI医疗健康",
+    "title": "一块 GPU 一秒接入几百个药物分子：给药研发提了个「加速包」",
+    "paraIndex": 4,
+    "start": 2363.01,
+    "end": 2380.72
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "开源多 Agent 调度平台 Milletcode：把好几个 AI 编程助手塞进同一个工作台",
+    "paraIndex": 0,
+    "start": 2390.23,
+    "end": 2403.28
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "开源多 Agent 调度平台 Milletcode：把好几个 AI 编程助手塞进同一个工作台",
+    "paraIndex": 1,
+    "start": 2403.28,
+    "end": 2416.5
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "开源多 Agent 调度平台 Milletcode：把好几个 AI 编程助手塞进同一个工作台",
+    "paraIndex": 2,
+    "start": 2416.5,
+    "end": 2432.94
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "开源多 Agent 调度平台 Milletcode：把好几个 AI 编程助手塞进同一个工作台",
+    "paraIndex": 3,
+    "start": 2432.94,
+    "end": 2459.21
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "开源多 Agent 调度平台 Milletcode：把好几个 AI 编程助手塞进同一个工作台",
+    "paraIndex": 4,
+    "start": 2459.21,
+    "end": 2475.16
+  },
+  {
+    "sort": 25,
+    "col": "开发工具",
+    "title": "Mistral Vibe：专门啃「老又大的代码库」的编程 Agent",
+    "paraIndex": 0,
+    "start": 2480.64,
+    "end": 2501.29
+  },
+  {
+    "sort": 25,
+    "col": "开发工具",
+    "title": "Mistral Vibe：专门啃「老又大的代码库」的编程 Agent",
+    "paraIndex": 1,
+    "start": 2501.29,
+    "end": 2521.0
+  },
+  {
+    "sort": 25,
+    "col": "开发工具",
+    "title": "Mistral Vibe：专门啃「老又大的代码库」的编程 Agent",
+    "paraIndex": 2,
+    "start": 2521.0,
+    "end": 2537.27
+  },
+  {
+    "sort": 25,
+    "col": "开发工具",
+    "title": "Mistral Vibe：专门啃「老又大的代码库」的编程 Agent",
+    "paraIndex": 3,
+    "start": 2537.27,
+    "end": 2538.52
+  },
+  {
+    "sort": 25,
+    "col": "开发工具",
+    "title": "Mistral Vibe：专门啃「老又大的代码库」的编程 Agent",
+    "paraIndex": 4,
+    "start": 2538.52,
+    "end": 2560.74
+  },
+  {
+    "sort": 25,
+    "col": "开发工具",
+    "title": "Mistral Vibe：专门啃「老又大的代码库」的编程 Agent",
+    "paraIndex": 5,
+    "start": 2560.74,
+    "end": 2573.88
+  },
+  {
+    "sort": 39,
+    "col": "开发工具",
+    "title": "蚂蚁链开源ZK虚拟机",
+    "paraIndex": 0,
+    "start": 2576.06,
+    "end": 2584.96
+  },
+  {
+    "sort": 18,
+    "col": "AI for Science",
+    "title": "不生成文字、只跑回环的模型，把推理速度抬了上千倍",
+    "paraIndex": 0,
+    "start": 2592.89,
+    "end": 2609.94
+  },
+  {
+    "sort": 18,
+    "col": "AI for Science",
+    "title": "不生成文字、只跑回环的模型，把推理速度抬了上千倍",
+    "paraIndex": 1,
+    "start": 2609.94,
+    "end": 2626.32
+  },
+  {
+    "sort": 18,
+    "col": "AI for Science",
+    "title": "不生成文字、只跑回环的模型，把推理速度抬了上千倍",
+    "paraIndex": 2,
+    "start": 2626.32,
+    "end": 2645.73
+  },
+  {
+    "sort": 18,
+    "col": "AI for Science",
+    "title": "不生成文字、只跑回环的模型，把推理速度抬了上千倍",
+    "paraIndex": 3,
+    "start": 2645.73,
+    "end": 2667.5
+  },
+  {
+    "sort": 18,
+    "col": "AI for Science",
+    "title": "不生成文字、只跑回环的模型，把推理速度抬了上千倍",
+    "paraIndex": 4,
+    "start": 2667.5,
+    "end": 2682.52
+  },
+  {
+    "sort": 18,
+    "col": "AI for Science",
+    "title": "不生成文字、只跑回环的模型，把推理速度抬了上千倍",
+    "paraIndex": 5,
+    "start": 2682.52,
+    "end": 2698.56
+  },
+  {
+    "sort": 19,
+    "col": "AI教育",
+    "title": "教室里的 AI 再聪明，「教师在环」也不能撤",
+    "paraIndex": 0,
+    "start": 2704.44,
+    "end": 2720.74
+  },
+  {
+    "sort": 19,
+    "col": "AI教育",
+    "title": "教室里的 AI 再聪明，「教师在环」也不能撤",
+    "paraIndex": 1,
+    "start": 2720.74,
+    "end": 2726.28
+  },
+  {
+    "sort": 19,
+    "col": "AI教育",
+    "title": "教室里的 AI 再聪明，「教师在环」也不能撤",
+    "paraIndex": 2,
+    "start": 2726.28,
+    "end": 2750.47
+  },
+  {
+    "sort": 19,
+    "col": "AI教育",
+    "title": "教室里的 AI 再聪明，「教师在环」也不能撤",
+    "paraIndex": 3,
+    "start": 2750.47,
+    "end": 2774.16
+  },
+  {
+    "sort": 19,
+    "col": "AI教育",
+    "title": "教室里的 AI 再聪明，「教师在环」也不能撤",
+    "paraIndex": 4,
+    "start": 2774.16,
+    "end": 2790.12
+  },
+  {
+    "sort": 20,
+    "col": "AI多模态",
+    "title": "让视频生成「懂物理」：InterPlay 把仿真和生成架在了一起",
+    "paraIndex": 0,
+    "start": 2797.48,
+    "end": 2813.65
+  },
+  {
+    "sort": 20,
+    "col": "AI多模态",
+    "title": "让视频生成「懂物理」：InterPlay 把仿真和生成架在了一起",
+    "paraIndex": 1,
+    "start": 2813.65,
+    "end": 2826.45
+  },
+  {
+    "sort": 20,
+    "col": "AI多模态",
+    "title": "让视频生成「懂物理」：InterPlay 把仿真和生成架在了一起",
+    "paraIndex": 2,
+    "start": 2826.45,
+    "end": 2843.9
+  },
+  {
+    "sort": 20,
+    "col": "AI多模态",
+    "title": "让视频生成「懂物理」：InterPlay 把仿真和生成架在了一起",
+    "paraIndex": 3,
+    "start": 2843.9,
+    "end": 2865.99
+  },
+  {
+    "sort": 20,
+    "col": "AI多模态",
+    "title": "让视频生成「懂物理」：InterPlay 把仿真和生成架在了一起",
+    "paraIndex": 4,
+    "start": 2865.99,
+    "end": 2879.28
+  },
+  {
+    "sort": 20,
+    "col": "AI多模态",
+    "title": "让视频生成「懂物理」：InterPlay 把仿真和生成架在了一起",
+    "paraIndex": 5,
+    "start": 2879.28,
+    "end": 2891.92
+  },
+  {
+    "sort": 27,
+    "col": "AI多模态",
+    "title": "语音识别新前沿 MAI Transcribe 2.5：这次拼的是「吵吵嚷嚷里也听得清」",
+    "paraIndex": 0,
+    "start": 2899.17,
+    "end": 2917.64
+  },
+  {
+    "sort": 27,
+    "col": "AI多模态",
+    "title": "语音识别新前沿 MAI Transcribe 2.5：这次拼的是「吵吵嚷嚷里也听得清」",
+    "paraIndex": 1,
+    "start": 2917.64,
+    "end": 2936.93
+  },
+  {
+    "sort": 27,
+    "col": "AI多模态",
+    "title": "语音识别新前沿 MAI Transcribe 2.5：这次拼的是「吵吵嚷嚷里也听得清」",
+    "paraIndex": 2,
+    "start": 2936.93,
+    "end": 2960.84
+  },
+  {
+    "sort": 27,
+    "col": "AI多模态",
+    "title": "语音识别新前沿 MAI Transcribe 2.5：这次拼的是「吵吵嚷嚷里也听得清」",
+    "paraIndex": 3,
+    "start": 2960.84,
+    "end": 2977.16
+  },
+  {
+    "sort": 27,
+    "col": "AI多模态",
+    "title": "语音识别新前沿 MAI Transcribe 2.5：这次拼的是「吵吵嚷嚷里也听得清」",
+    "paraIndex": 4,
+    "start": 2977.16,
+    "end": 2992.0
+  },
+  {
+    "sort": 21,
+    "col": "硬件算力",
+    "title": "华为昇腾订单排到 2027，DeepSeek 开源的这一步比「订单排满」更值钱",
+    "paraIndex": 0,
+    "start": 3000.5,
+    "end": 3016.68
+  },
+  {
+    "sort": 21,
+    "col": "硬件算力",
+    "title": "华为昇腾订单排到 2027，DeepSeek 开源的这一步比「订单排满」更值钱",
+    "paraIndex": 1,
+    "start": 3016.68,
+    "end": 3027.31
+  },
+  {
+    "sort": 21,
+    "col": "硬件算力",
+    "title": "华为昇腾订单排到 2027，DeepSeek 开源的这一步比「订单排满」更值钱",
+    "paraIndex": 2,
+    "start": 3027.31,
+    "end": 3055.42
+  },
+  {
+    "sort": 21,
+    "col": "硬件算力",
+    "title": "华为昇腾订单排到 2027，DeepSeek 开源的这一步比「订单排满」更值钱",
+    "paraIndex": 3,
+    "start": 3055.42,
+    "end": 3071.6
+  },
+  {
+    "sort": 21,
+    "col": "硬件算力",
+    "title": "华为昇腾订单排到 2027，DeepSeek 开源的这一步比「订单排满」更值钱",
+    "paraIndex": 4,
+    "start": 3071.6,
+    "end": 3084.68
+  },
+  {
+    "sort": 33,
+    "col": "硬件算力",
+    "title": "瑞萨据传买夏普旧厂扩自产",
+    "paraIndex": 0,
+    "start": 3087.2,
+    "end": 3096.68
+  },
+  {
+    "sort": 34,
+    "col": "硬件算力",
+    "title": "英伟达联手Cerebras算力异构化",
+    "paraIndex": 0,
+    "start": 3099.85,
+    "end": 3109.04
+  },
+  {
+    "sort": 29,
+    "col": "AI数据",
+    "title": "大模型互相「蒸馏」：训练数据正在变成一场静默的资源争夺",
+    "paraIndex": 0,
+    "start": 3116.14,
+    "end": 3129.64
+  },
+  {
+    "sort": 29,
+    "col": "AI数据",
+    "title": "大模型互相「蒸馏」：训练数据正在变成一场静默的资源争夺",
+    "paraIndex": 1,
+    "start": 3129.64,
+    "end": 3143.49
+  },
+  {
+    "sort": 29,
+    "col": "AI数据",
+    "title": "大模型互相「蒸馏」：训练数据正在变成一场静默的资源争夺",
+    "paraIndex": 2,
+    "start": 3143.49,
+    "end": 3168.35
+  },
+  {
+    "sort": 29,
+    "col": "AI数据",
+    "title": "大模型互相「蒸馏」：训练数据正在变成一场静默的资源争夺",
+    "paraIndex": 3,
+    "start": 3168.35,
+    "end": 3185.92
+  },
+  {
+    "sort": 29,
+    "col": "AI数据",
+    "title": "大模型互相「蒸馏」：训练数据正在变成一场静默的资源争夺",
+    "paraIndex": 4,
+    "start": 3185.92,
+    "end": 3200.84
+  }
+]
