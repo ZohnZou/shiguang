@@ -1,0 +1,1290 @@
+[
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "美国开发者写代码花的钱，4% 是给中国模型，现在这个数变成了 34%",
+    "paraIndex": 0,
+    "start": 8.41,
+    "end": 39.0
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "美国开发者写代码花的钱，4% 是给中国模型，现在这个数变成了 34%",
+    "paraIndex": 1,
+    "start": 39.0,
+    "end": 45.08
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "美国开发者写代码花的钱，4% 是给中国模型，现在这个数变成了 34%",
+    "paraIndex": 2,
+    "start": 45.08,
+    "end": 69.77
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "美国开发者写代码花的钱，4% 是给中国模型，现在这个数变成了 34%",
+    "paraIndex": 3,
+    "start": 69.77,
+    "end": 73.88
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "美国开发者写代码花的钱，4% 是给中国模型，现在这个数变成了 34%",
+    "paraIndex": 4,
+    "start": 73.88,
+    "end": 91.59
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "美国开发者写代码花的钱，4% 是给中国模型，现在这个数变成了 34%",
+    "paraIndex": 5,
+    "start": 91.59,
+    "end": 103.04
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "美国开发者写代码花的钱，4% 是给中国模型，现在这个数变成了 34%",
+    "paraIndex": 6,
+    "start": 103.04,
+    "end": 116.46
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "美国开发者写代码花的钱，4% 是给中国模型，现在这个数变成了 34%",
+    "paraIndex": 7,
+    "start": 116.46,
+    "end": 143.3
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "美国开发者写代码花的钱，4% 是给中国模型，现在这个数变成了 34%",
+    "paraIndex": 8,
+    "start": 143.3,
+    "end": 165.84
+  },
+  {
+    "sort": 1,
+    "col": "封面故事",
+    "title": "美国开发者写代码花的钱，4% 是给中国模型，现在这个数变成了 34%",
+    "paraIndex": 9,
+    "start": 165.84,
+    "end": 168.52
+  },
+  {
+    "sort": 20,
+    "col": "AI速览",
+    "title": "谷歌让 Nano Banana 3 接进 Antigravity：透明素材和精准控图上线",
+    "paraIndex": 0,
+    "start": 176.57,
+    "end": 183.64
+  },
+  {
+    "sort": 21,
+    "col": "AI速览",
+    "title": "腾讯混元 3D 上新：原生四边面低模，最快十几秒出",
+    "paraIndex": 0,
+    "start": 188.09,
+    "end": 197.16
+  },
+  {
+    "sort": 22,
+    "col": "AI速览",
+    "title": "英伟达、AMD 加强 AI 芯片追踪，想在序列号上堵住流向的漏洞",
+    "paraIndex": 0,
+    "start": 202.66,
+    "end": 209.32
+  },
+  {
+    "sort": 23,
+    "col": "AI速览",
+    "title": "GPT-6.3 实测曝光：速度更快，成本不到对手一半",
+    "paraIndex": 0,
+    "start": 214.27,
+    "end": 220.88
+  },
+  {
+    "sort": 24,
+    "col": "AI速览",
+    "title": "首届 CANN 挑战赛收官，口号从「造出来」转到「用起来」",
+    "paraIndex": 0,
+    "start": 225.69,
+    "end": 233.88
+  },
+  {
+    "sort": 25,
+    "col": "AI速览",
+    "title": "英伟达微软 OpenAI 组新联盟，要让 AI 智能体之间「数据互通」",
+    "paraIndex": 0,
+    "start": 239.57,
+    "end": 247.32
+  },
+  {
+    "sort": 26,
+    "col": "AI速览",
+    "title": "广州《人工智能发展促进条例》敲定施行时间，实践上升为地方法规",
+    "paraIndex": 0,
+    "start": 253.0,
+    "end": 259.96
+  },
+  {
+    "sort": 27,
+    "col": "AI速览",
+    "title": "Anthropic 高薪挖硬件安全研究员，机器人安全从「代码层」上到「会伤人」层",
+    "paraIndex": 0,
+    "start": 266.58,
+    "end": 277.08
+  },
+  {
+    "sort": 28,
+    "col": "AI速览",
+    "title": "深圳发布人工智能与应用发展行动计划，布局到 2028 年",
+    "paraIndex": 0,
+    "start": 282.28,
+    "end": 288.56
+  },
+  {
+    "sort": 29,
+    "col": "AI速览",
+    "title": "阿里整合 B 端产品线，重构多智能体协同生态",
+    "paraIndex": 0,
+    "start": 292.84,
+    "end": 300.84
+  },
+  {
+    "sort": 30,
+    "col": "AI速览",
+    "title": "片头导语",
+    "paraIndex": 0,
+    "start": 301.74,
+    "end": 330.12
+  },
+  {
+    "sort": 31,
+    "col": "AI速览",
+    "title": "片尾预告",
+    "paraIndex": 0,
+    "start": 330.98,
+    "end": 350.36
+  },
+  {
+    "sort": 33,
+    "col": "AI速览",
+    "title": "AI 数据中心抢芯片，普通汽车跟着涨价",
+    "paraIndex": 0,
+    "start": 353.94,
+    "end": 364.32
+  },
+  {
+    "sort": 34,
+    "col": "AI速览",
+    "title": "马斯克的 Tesla-SpaceX 超级合并，被拆穿「从来就算不过账」",
+    "paraIndex": 0,
+    "start": 369.62,
+    "end": 378.44
+  },
+  {
+    "sort": 35,
+    "col": "AI速览",
+    "title": "OpenAI 再次叫停前沿模型开发，AI+网络安全升为国家级战略方向",
+    "paraIndex": 0,
+    "start": 384.23,
+    "end": 394.0
+  },
+  {
+    "sort": 36,
+    "col": "AI速览",
+    "title": "Cloak 论文：一段人耳听不见的声音，能骗过大模型的测试防御",
+    "paraIndex": 0,
+    "start": 399.23,
+    "end": 409.36
+  },
+  {
+    "sort": 37,
+    "col": "AI速览",
+    "title": "WearAct：会「流式」流汗贴合的虚拟试穿，不再是一张静态摆拍",
+    "paraIndex": 0,
+    "start": 414.93,
+    "end": 424.04
+  },
+  {
+    "sort": 38,
+    "col": "AI速览",
+    "title": "国产算力与机器人热点轮番活跃，短线情绪修复",
+    "paraIndex": 0,
+    "start": 427.95,
+    "end": 438.8
+  },
+  {
+    "sort": 39,
+    "col": "AI速览",
+    "title": "AI 芯片越做越大，先进封装成了下一个跟不上就掉队的环节",
+    "paraIndex": 0,
+    "start": 444.06,
+    "end": 453.32
+  },
+  {
+    "sort": 40,
+    "col": "AI速览",
+    "title": "投大模型早期轮像做慈善：一位投过几家的投资人说的大实话",
+    "paraIndex": 0,
+    "start": 458.17,
+    "end": 469.24
+  },
+  {
+    "sort": 41,
+    "col": "AI速览",
+    "title": "UpBeat 论文：让数字人边说话边「手舞足蹈」，还不偷看未来",
+    "paraIndex": 0,
+    "start": 474.56,
+    "end": 484.88
+  },
+  {
+    "sort": 42,
+    "col": "AI速览",
+    "title": "FORGE-Bench：给「工厂场景推理」的 AI 立了一把新标尺",
+    "paraIndex": 0,
+    "start": 490.03,
+    "end": 499.56
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 0,
+    "start": 507.04,
+    "end": 534.0
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 1,
+    "start": 534.0,
+    "end": 548.78
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 2,
+    "start": 548.78,
+    "end": 553.48
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 3,
+    "start": 553.48,
+    "end": 568.09
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 4,
+    "start": 568.09,
+    "end": 578.52
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 5,
+    "start": 578.52,
+    "end": 588.96
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 6,
+    "start": 588.96,
+    "end": 626.35
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 7,
+    "start": 626.35,
+    "end": 629.31
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 8,
+    "start": 629.31,
+    "end": 642.53
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 9,
+    "start": 642.53,
+    "end": 660.96
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 10,
+    "start": 660.96,
+    "end": 663.4
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 11,
+    "start": 663.4,
+    "end": 678.18
+  },
+  {
+    "sort": 2,
+    "col": "研究前沿",
+    "title": "看一家 AI 公司估值，别一个问题全问，要拆成三个问题分开答",
+    "paraIndex": 12,
+    "start": 678.18,
+    "end": 698.88
+  },
+  {
+    "sort": 3,
+    "col": "数据一图",
+    "title": "算力狂飙踩刹车：2028 需求被砍掉一大截，OpenAI 一个人被削掉 6GW",
+    "paraIndex": 0,
+    "start": 707.57,
+    "end": 733.14
+  },
+  {
+    "sort": 3,
+    "col": "数据一图",
+    "title": "算力狂飙踩刹车：2028 需求被砍掉一大截，OpenAI 一个人被削掉 6GW",
+    "paraIndex": 1,
+    "start": 733.14,
+    "end": 741.66
+  },
+  {
+    "sort": 3,
+    "col": "数据一图",
+    "title": "算力狂飙踩刹车：2028 需求被砍掉一大截，OpenAI 一个人被削掉 6GW",
+    "paraIndex": 2,
+    "start": 741.66,
+    "end": 760.21
+  },
+  {
+    "sort": 3,
+    "col": "数据一图",
+    "title": "算力狂飙踩刹车：2028 需求被砍掉一大截，OpenAI 一个人被削掉 6GW",
+    "paraIndex": 3,
+    "start": 760.21,
+    "end": 762.72
+  },
+  {
+    "sort": 3,
+    "col": "数据一图",
+    "title": "算力狂飙踩刹车：2028 需求被砍掉一大截，OpenAI 一个人被削掉 6GW",
+    "paraIndex": 4,
+    "start": 762.72,
+    "end": 777.09
+  },
+  {
+    "sort": 3,
+    "col": "数据一图",
+    "title": "算力狂飙踩刹车：2028 需求被砍掉一大截，OpenAI 一个人被削掉 6GW",
+    "paraIndex": 5,
+    "start": 777.09,
+    "end": 786.95
+  },
+  {
+    "sort": 3,
+    "col": "数据一图",
+    "title": "算力狂飙踩刹车：2028 需求被砍掉一大截，OpenAI 一个人被削掉 6GW",
+    "paraIndex": 6,
+    "start": 786.95,
+    "end": 814.36
+  },
+  {
+    "sort": 3,
+    "col": "数据一图",
+    "title": "算力狂飙踩刹车：2028 需求被砍掉一大截，OpenAI 一个人被削掉 6GW",
+    "paraIndex": 7,
+    "start": 814.36,
+    "end": 833.08
+  },
+  {
+    "sort": 4,
+    "col": "产业链·一眼看懂",
+    "title": "三个人倒卖 Nvidia 芯片被美国起诉，牵出 AI 芯片「灰色中转站」整条链",
+    "paraIndex": 0,
+    "start": 842.44,
+    "end": 866.79
+  },
+  {
+    "sort": 4,
+    "col": "产业链·一眼看懂",
+    "title": "三个人倒卖 Nvidia 芯片被美国起诉，牵出 AI 芯片「灰色中转站」整条链",
+    "paraIndex": 1,
+    "start": 866.79,
+    "end": 880.75
+  },
+  {
+    "sort": 4,
+    "col": "产业链·一眼看懂",
+    "title": "三个人倒卖 Nvidia 芯片被美国起诉，牵出 AI 芯片「灰色中转站」整条链",
+    "paraIndex": 2,
+    "start": 880.75,
+    "end": 886.37
+  },
+  {
+    "sort": 4,
+    "col": "产业链·一眼看懂",
+    "title": "三个人倒卖 Nvidia 芯片被美国起诉，牵出 AI 芯片「灰色中转站」整条链",
+    "paraIndex": 3,
+    "start": 886.37,
+    "end": 909.36
+  },
+  {
+    "sort": 4,
+    "col": "产业链·一眼看懂",
+    "title": "三个人倒卖 Nvidia 芯片被美国起诉，牵出 AI 芯片「灰色中转站」整条链",
+    "paraIndex": 4,
+    "start": 909.36,
+    "end": 925.87
+  },
+  {
+    "sort": 4,
+    "col": "产业链·一眼看懂",
+    "title": "三个人倒卖 Nvidia 芯片被美国起诉，牵出 AI 芯片「灰色中转站」整条链",
+    "paraIndex": 5,
+    "start": 925.87,
+    "end": 926.55
+  },
+  {
+    "sort": 4,
+    "col": "产业链·一眼看懂",
+    "title": "三个人倒卖 Nvidia 芯片被美国起诉，牵出 AI 芯片「灰色中转站」整条链",
+    "paraIndex": 6,
+    "start": 926.55,
+    "end": 946.3
+  },
+  {
+    "sort": 4,
+    "col": "产业链·一眼看懂",
+    "title": "三个人倒卖 Nvidia 芯片被美国起诉，牵出 AI 芯片「灰色中转站」整条链",
+    "paraIndex": 7,
+    "start": 946.3,
+    "end": 965.2
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "「估值 250 亿美元」这种新闻，十个有八个只肯告诉你第一问",
+    "paraIndex": 0,
+    "start": 972.83,
+    "end": 999.28
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "「估值 250 亿美元」这种新闻，十个有八个只肯告诉你第一问",
+    "paraIndex": 1,
+    "start": 999.28,
+    "end": 1013.13
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "「估值 250 亿美元」这种新闻，十个有八个只肯告诉你第一问",
+    "paraIndex": 2,
+    "start": 1013.13,
+    "end": 1016.15
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "「估值 250 亿美元」这种新闻，十个有八个只肯告诉你第一问",
+    "paraIndex": 3,
+    "start": 1016.15,
+    "end": 1023.78
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "「估值 250 亿美元」这种新闻，十个有八个只肯告诉你第一问",
+    "paraIndex": 4,
+    "start": 1023.78,
+    "end": 1040.82
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "「估值 250 亿美元」这种新闻，十个有八个只肯告诉你第一问",
+    "paraIndex": 5,
+    "start": 1040.82,
+    "end": 1051.48
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "「估值 250 亿美元」这种新闻，十个有八个只肯告诉你第一问",
+    "paraIndex": 6,
+    "start": 1051.48,
+    "end": 1075.62
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "「估值 250 亿美元」这种新闻，十个有八个只肯告诉你第一问",
+    "paraIndex": 7,
+    "start": 1075.62,
+    "end": 1076.33
+  },
+  {
+    "sort": 5,
+    "col": "拾光立场",
+    "title": "「估值 250 亿美元」这种新闻，十个有八个只肯告诉你第一问",
+    "paraIndex": 8,
+    "start": 1076.33,
+    "end": 1094.08
+  },
+  {
+    "sort": 6,
+    "col": "物理AI",
+    "title": "苹果把桌面机器人定在 2027 年底上市，这不是「造人」是「造会挪位的 iPad」",
+    "paraIndex": 0,
+    "start": 1103.0,
+    "end": 1121.16
+  },
+  {
+    "sort": 6,
+    "col": "物理AI",
+    "title": "苹果把桌面机器人定在 2027 年底上市，这不是「造人」是「造会挪位的 iPad」",
+    "paraIndex": 1,
+    "start": 1121.16,
+    "end": 1141.79
+  },
+  {
+    "sort": 6,
+    "col": "物理AI",
+    "title": "苹果把桌面机器人定在 2027 年底上市，这不是「造人」是「造会挪位的 iPad」",
+    "paraIndex": 2,
+    "start": 1141.79,
+    "end": 1161.77
+  },
+  {
+    "sort": 6,
+    "col": "物理AI",
+    "title": "苹果把桌面机器人定在 2027 年底上市，这不是「造人」是「造会挪位的 iPad」",
+    "paraIndex": 3,
+    "start": 1161.77,
+    "end": 1182.74
+  },
+  {
+    "sort": 6,
+    "col": "物理AI",
+    "title": "苹果把桌面机器人定在 2027 年底上市，这不是「造人」是「造会挪位的 iPad」",
+    "paraIndex": 4,
+    "start": 1182.74,
+    "end": 1200.4
+  },
+  {
+    "sort": 7,
+    "col": "物理AI",
+    "title": "具身智能「喧嚣退潮」之后，投资人开始问：哪条路能留在牌桌上",
+    "paraIndex": 0,
+    "start": 1205.94,
+    "end": 1225.14
+  },
+  {
+    "sort": 7,
+    "col": "物理AI",
+    "title": "具身智能「喧嚣退潮」之后，投资人开始问：哪条路能留在牌桌上",
+    "paraIndex": 1,
+    "start": 1225.14,
+    "end": 1241.93
+  },
+  {
+    "sort": 7,
+    "col": "物理AI",
+    "title": "具身智能「喧嚣退潮」之后，投资人开始问：哪条路能留在牌桌上",
+    "paraIndex": 2,
+    "start": 1241.93,
+    "end": 1264.27
+  },
+  {
+    "sort": 7,
+    "col": "物理AI",
+    "title": "具身智能「喧嚣退潮」之后，投资人开始问：哪条路能留在牌桌上",
+    "paraIndex": 3,
+    "start": 1264.27,
+    "end": 1276.64
+  },
+  {
+    "sort": 7,
+    "col": "物理AI",
+    "title": "具身智能「喧嚣退潮」之后，投资人开始问：哪条路能留在牌桌上",
+    "paraIndex": 4,
+    "start": 1276.64,
+    "end": 1290.48
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "国产算力的「下一步」被点破了：不是造芯片，是做预训练",
+    "paraIndex": 0,
+    "start": 1297.57,
+    "end": 1320.93
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "国产算力的「下一步」被点破了：不是造芯片，是做预训练",
+    "paraIndex": 1,
+    "start": 1320.93,
+    "end": 1327.33
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "国产算力的「下一步」被点破了：不是造芯片，是做预训练",
+    "paraIndex": 2,
+    "start": 1327.33,
+    "end": 1338.23
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "国产算力的「下一步」被点破了：不是造芯片，是做预训练",
+    "paraIndex": 3,
+    "start": 1338.23,
+    "end": 1355.53
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "国产算力的「下一步」被点破了：不是造芯片，是做预训练",
+    "paraIndex": 4,
+    "start": 1355.53,
+    "end": 1375.6
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "国产算力的「下一步」被点破了：不是造芯片，是做预训练",
+    "paraIndex": 5,
+    "start": 1375.6,
+    "end": 1391.17
+  },
+  {
+    "sort": 8,
+    "col": "中国AI视角",
+    "title": "国产算力的「下一步」被点破了：不是造芯片，是做预训练",
+    "paraIndex": 6,
+    "start": 1391.17,
+    "end": 1393.76
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 0,
+    "start": 1401.79,
+    "end": 1426.43
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 1,
+    "start": 1426.43,
+    "end": 1442.21
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 2,
+    "start": 1442.21,
+    "end": 1465.47
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 3,
+    "start": 1465.47,
+    "end": 1466.44
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 4,
+    "start": 1466.44,
+    "end": 1495.92
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 5,
+    "start": 1495.92,
+    "end": 1510.04
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 6,
+    "start": 1510.04,
+    "end": 1517.65
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 7,
+    "start": 1517.65,
+    "end": 1525.13
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 8,
+    "start": 1525.13,
+    "end": 1527.07
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 9,
+    "start": 1527.07,
+    "end": 1528.73
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 10,
+    "start": 1528.73,
+    "end": 1558.21
+  },
+  {
+    "sort": 9,
+    "col": "这周能用上",
+    "title": "把 Claude Code 变成剪片子的人：装一个 OpenMontage，说一句话出片",
+    "paraIndex": 11,
+    "start": 1558.21,
+    "end": 1568.32
+  },
+  {
+    "sort": 10,
+    "col": "AI多模态",
+    "title": "谷歌 Nano Banana 3 打出一张新牌：图片终于能像 PS 一样「分图层」改了",
+    "paraIndex": 0,
+    "start": 1577.8,
+    "end": 1597.25
+  },
+  {
+    "sort": 10,
+    "col": "AI多模态",
+    "title": "谷歌 Nano Banana 3 打出一张新牌：图片终于能像 PS 一样「分图层」改了",
+    "paraIndex": 1,
+    "start": 1597.25,
+    "end": 1612.88
+  },
+  {
+    "sort": 10,
+    "col": "AI多模态",
+    "title": "谷歌 Nano Banana 3 打出一张新牌：图片终于能像 PS 一样「分图层」改了",
+    "paraIndex": 2,
+    "start": 1612.88,
+    "end": 1636.32
+  },
+  {
+    "sort": 10,
+    "col": "AI多模态",
+    "title": "谷歌 Nano Banana 3 打出一张新牌：图片终于能像 PS 一样「分图层」改了",
+    "paraIndex": 3,
+    "start": 1636.32,
+    "end": 1644.8
+  },
+  {
+    "sort": 10,
+    "col": "AI多模态",
+    "title": "谷歌 Nano Banana 3 打出一张新牌：图片终于能像 PS 一样「分图层」改了",
+    "paraIndex": 4,
+    "start": 1644.8,
+    "end": 1658.6
+  },
+  {
+    "sort": 11,
+    "col": "AI应用",
+    "title": "一个独立开发者开源了「无审查」AI 画图视频工具，几万人几周内涌进来",
+    "paraIndex": 0,
+    "start": 1666.98,
+    "end": 1686.25
+  },
+  {
+    "sort": 11,
+    "col": "AI应用",
+    "title": "一个独立开发者开源了「无审查」AI 画图视频工具，几万人几周内涌进来",
+    "paraIndex": 1,
+    "start": 1686.25,
+    "end": 1700.87
+  },
+  {
+    "sort": 11,
+    "col": "AI应用",
+    "title": "一个独立开发者开源了「无审查」AI 画图视频工具，几万人几周内涌进来",
+    "paraIndex": 2,
+    "start": 1700.87,
+    "end": 1705.15
+  },
+  {
+    "sort": 11,
+    "col": "AI应用",
+    "title": "一个独立开发者开源了「无审查」AI 画图视频工具，几万人几周内涌进来",
+    "paraIndex": 3,
+    "start": 1705.15,
+    "end": 1717.1
+  },
+  {
+    "sort": 11,
+    "col": "AI应用",
+    "title": "一个独立开发者开源了「无审查」AI 画图视频工具，几万人几周内涌进来",
+    "paraIndex": 4,
+    "start": 1717.1,
+    "end": 1723.35
+  },
+  {
+    "sort": 11,
+    "col": "AI应用",
+    "title": "一个独立开发者开源了「无审查」AI 画图视频工具，几万人几周内涌进来",
+    "paraIndex": 5,
+    "start": 1723.35,
+    "end": 1744.04
+  },
+  {
+    "sort": 11,
+    "col": "AI应用",
+    "title": "一个独立开发者开源了「无审查」AI 画图视频工具，几万人几周内涌进来",
+    "paraIndex": 6,
+    "start": 1744.04,
+    "end": 1761.16
+  },
+  {
+    "sort": 12,
+    "col": "AI医疗健康",
+    "title": "多模态大模型「给医学影像打分」的水平，已经追平人类评审",
+    "paraIndex": 0,
+    "start": 1768.41,
+    "end": 1788.09
+  },
+  {
+    "sort": 12,
+    "col": "AI医疗健康",
+    "title": "多模态大模型「给医学影像打分」的水平，已经追平人类评审",
+    "paraIndex": 1,
+    "start": 1788.09,
+    "end": 1798.8
+  },
+  {
+    "sort": 12,
+    "col": "AI医疗健康",
+    "title": "多模态大模型「给医学影像打分」的水平，已经追平人类评审",
+    "paraIndex": 2,
+    "start": 1798.8,
+    "end": 1817.61
+  },
+  {
+    "sort": 12,
+    "col": "AI医疗健康",
+    "title": "多模态大模型「给医学影像打分」的水平，已经追平人类评审",
+    "paraIndex": 3,
+    "start": 1817.61,
+    "end": 1839.71
+  },
+  {
+    "sort": 12,
+    "col": "AI医疗健康",
+    "title": "多模态大模型「给医学影像打分」的水平，已经追平人类评审",
+    "paraIndex": 4,
+    "start": 1839.71,
+    "end": 1854.56
+  },
+  {
+    "sort": 13,
+    "col": "AI for Science",
+    "title": "给科学论文搜「相关研究」，AI 做了一件冷门但值钱的事",
+    "paraIndex": 0,
+    "start": 1862.54,
+    "end": 1883.27
+  },
+  {
+    "sort": 13,
+    "col": "AI for Science",
+    "title": "给科学论文搜「相关研究」，AI 做了一件冷门但值钱的事",
+    "paraIndex": 1,
+    "start": 1883.27,
+    "end": 1896.51
+  },
+  {
+    "sort": 13,
+    "col": "AI for Science",
+    "title": "给科学论文搜「相关研究」，AI 做了一件冷门但值钱的事",
+    "paraIndex": 2,
+    "start": 1896.51,
+    "end": 1916.45
+  },
+  {
+    "sort": 13,
+    "col": "AI for Science",
+    "title": "给科学论文搜「相关研究」，AI 做了一件冷门但值钱的事",
+    "paraIndex": 3,
+    "start": 1916.45,
+    "end": 1929.85
+  },
+  {
+    "sort": 13,
+    "col": "AI for Science",
+    "title": "给科学论文搜「相关研究」，AI 做了一件冷门但值钱的事",
+    "paraIndex": 4,
+    "start": 1929.85,
+    "end": 1946.6
+  },
+  {
+    "sort": 14,
+    "col": "AI数据",
+    "title": "信通院发了《AI 高质量数据集建设指南》：数据这关，要从「能用」讲到「干不干净」",
+    "paraIndex": 0,
+    "start": 1955.34,
+    "end": 1969.37
+  },
+  {
+    "sort": 14,
+    "col": "AI数据",
+    "title": "信通院发了《AI 高质量数据集建设指南》：数据这关，要从「能用」讲到「干不干净」",
+    "paraIndex": 1,
+    "start": 1969.37,
+    "end": 1982.73
+  },
+  {
+    "sort": 14,
+    "col": "AI数据",
+    "title": "信通院发了《AI 高质量数据集建设指南》：数据这关，要从「能用」讲到「干不干净」",
+    "paraIndex": 2,
+    "start": 1982.73,
+    "end": 2006.66
+  },
+  {
+    "sort": 14,
+    "col": "AI数据",
+    "title": "信通院发了《AI 高质量数据集建设指南》：数据这关，要从「能用」讲到「干不干净」",
+    "paraIndex": 3,
+    "start": 2006.66,
+    "end": 2022.66
+  },
+  {
+    "sort": 14,
+    "col": "AI数据",
+    "title": "信通院发了《AI 高质量数据集建设指南》：数据这关，要从「能用」讲到「干不干净」",
+    "paraIndex": 4,
+    "start": 2022.66,
+    "end": 2036.52
+  },
+  {
+    "sort": 15,
+    "col": "AI安全",
+    "title": "Anthropic 突然禁止用 Claude 研究「广泛使用的加密技术」漏洞，这是一道自缚的绳",
+    "paraIndex": 0,
+    "start": 2046.18,
+    "end": 2064.04
+  },
+  {
+    "sort": 15,
+    "col": "AI安全",
+    "title": "Anthropic 突然禁止用 Claude 研究「广泛使用的加密技术」漏洞，这是一道自缚的绳",
+    "paraIndex": 1,
+    "start": 2064.04,
+    "end": 2071.12
+  },
+  {
+    "sort": 15,
+    "col": "AI安全",
+    "title": "Anthropic 突然禁止用 Claude 研究「广泛使用的加密技术」漏洞，这是一道自缚的绳",
+    "paraIndex": 2,
+    "start": 2071.12,
+    "end": 2086.41
+  },
+  {
+    "sort": 15,
+    "col": "AI安全",
+    "title": "Anthropic 突然禁止用 Claude 研究「广泛使用的加密技术」漏洞，这是一道自缚的绳",
+    "paraIndex": 3,
+    "start": 2086.41,
+    "end": 2091.39
+  },
+  {
+    "sort": 15,
+    "col": "AI安全",
+    "title": "Anthropic 突然禁止用 Claude 研究「广泛使用的加密技术」漏洞，这是一道自缚的绳",
+    "paraIndex": 4,
+    "start": 2091.39,
+    "end": 2101.53
+  },
+  {
+    "sort": 15,
+    "col": "AI安全",
+    "title": "Anthropic 突然禁止用 Claude 研究「广泛使用的加密技术」漏洞，这是一道自缚的绳",
+    "paraIndex": 5,
+    "start": 2101.53,
+    "end": 2113.12
+  },
+  {
+    "sort": 15,
+    "col": "AI安全",
+    "title": "Anthropic 突然禁止用 Claude 研究「广泛使用的加密技术」漏洞，这是一道自缚的绳",
+    "paraIndex": 6,
+    "start": 2113.12,
+    "end": 2124.38
+  },
+  {
+    "sort": 15,
+    "col": "AI安全",
+    "title": "Anthropic 突然禁止用 Claude 研究「广泛使用的加密技术」漏洞，这是一道自缚的绳",
+    "paraIndex": 7,
+    "start": 2124.38,
+    "end": 2141.28
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "Codex CLI 0.175 更新，加了一件「把密钥泄露挡在流水线外」的事",
+    "paraIndex": 0,
+    "start": 2149.29,
+    "end": 2170.65
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "Codex CLI 0.175 更新，加了一件「把密钥泄露挡在流水线外」的事",
+    "paraIndex": 1,
+    "start": 2170.65,
+    "end": 2190.44
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "Codex CLI 0.175 更新，加了一件「把密钥泄露挡在流水线外」的事",
+    "paraIndex": 2,
+    "start": 2190.44,
+    "end": 2209.13
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "Codex CLI 0.175 更新，加了一件「把密钥泄露挡在流水线外」的事",
+    "paraIndex": 3,
+    "start": 2209.13,
+    "end": 2218.24
+  },
+  {
+    "sort": 16,
+    "col": "开发工具",
+    "title": "Codex CLI 0.175 更新，加了一件「把密钥泄露挡在流水线外」的事",
+    "paraIndex": 4,
+    "start": 2218.24,
+    "end": 2239.76
+  },
+  {
+    "sort": 17,
+    "col": "AI Agent",
+    "title": "OpenAI 给它的 AI 智能体开了「专属邮箱」：@dotmail.com 里住着一个会替你做事的同事",
+    "paraIndex": 0,
+    "start": 2251.09,
+    "end": 2269.96
+  },
+  {
+    "sort": 17,
+    "col": "AI Agent",
+    "title": "OpenAI 给它的 AI 智能体开了「专属邮箱」：@dotmail.com 里住着一个会替你做事的同事",
+    "paraIndex": 1,
+    "start": 2269.96,
+    "end": 2278.66
+  },
+  {
+    "sort": 17,
+    "col": "AI Agent",
+    "title": "OpenAI 给它的 AI 智能体开了「专属邮箱」：@dotmail.com 里住着一个会替你做事的同事",
+    "paraIndex": 2,
+    "start": 2278.66,
+    "end": 2296.56
+  },
+  {
+    "sort": 17,
+    "col": "AI Agent",
+    "title": "OpenAI 给它的 AI 智能体开了「专属邮箱」：@dotmail.com 里住着一个会替你做事的同事",
+    "paraIndex": 3,
+    "start": 2296.56,
+    "end": 2315.27
+  },
+  {
+    "sort": 17,
+    "col": "AI Agent",
+    "title": "OpenAI 给它的 AI 智能体开了「专属邮箱」：@dotmail.com 里住着一个会替你做事的同事",
+    "paraIndex": 4,
+    "start": 2315.27,
+    "end": 2329.06
+  },
+  {
+    "sort": 17,
+    "col": "AI Agent",
+    "title": "OpenAI 给它的 AI 智能体开了「专属邮箱」：@dotmail.com 里住着一个会替你做事的同事",
+    "paraIndex": 5,
+    "start": 2329.06,
+    "end": 2350.4
+  },
+  {
+    "sort": 18,
+    "col": "行业动态",
+    "title": "理想要把 AI 眼镜业务拆出来独立融资：眼镜正变成下一个「AI 入口」的兵家必争之地",
+    "paraIndex": 0,
+    "start": 2359.57,
+    "end": 2373.91
+  },
+  {
+    "sort": 18,
+    "col": "行业动态",
+    "title": "理想要把 AI 眼镜业务拆出来独立融资：眼镜正变成下一个「AI 入口」的兵家必争之地",
+    "paraIndex": 1,
+    "start": 2373.91,
+    "end": 2389.25
+  },
+  {
+    "sort": 18,
+    "col": "行业动态",
+    "title": "理想要把 AI 眼镜业务拆出来独立融资：眼镜正变成下一个「AI 入口」的兵家必争之地",
+    "paraIndex": 2,
+    "start": 2389.25,
+    "end": 2407.6
+  },
+  {
+    "sort": 18,
+    "col": "行业动态",
+    "title": "理想要把 AI 眼镜业务拆出来独立融资：眼镜正变成下一个「AI 入口」的兵家必争之地",
+    "paraIndex": 3,
+    "start": 2407.6,
+    "end": 2427.61
+  },
+  {
+    "sort": 18,
+    "col": "行业动态",
+    "title": "理想要把 AI 眼镜业务拆出来独立融资：眼镜正变成下一个「AI 入口」的兵家必争之地",
+    "paraIndex": 4,
+    "start": 2427.61,
+    "end": 2441.28
+  },
+  {
+    "sort": 19,
+    "col": "硬件算力",
+    "title": "2027 年 AI 芯片出货还要两位数增长，但真正的瓶颈换成了「怎么给热卡散热」",
+    "paraIndex": 0,
+    "start": 2450.26,
+    "end": 2468.39
+  },
+  {
+    "sort": 19,
+    "col": "硬件算力",
+    "title": "2027 年 AI 芯片出货还要两位数增长，但真正的瓶颈换成了「怎么给热卡散热」",
+    "paraIndex": 1,
+    "start": 2468.39,
+    "end": 2477.2
+  },
+  {
+    "sort": 19,
+    "col": "硬件算力",
+    "title": "2027 年 AI 芯片出货还要两位数增长，但真正的瓶颈换成了「怎么给热卡散热」",
+    "paraIndex": 2,
+    "start": 2477.2,
+    "end": 2499.23
+  },
+  {
+    "sort": 19,
+    "col": "硬件算力",
+    "title": "2027 年 AI 芯片出货还要两位数增长，但真正的瓶颈换成了「怎么给热卡散热」",
+    "paraIndex": 3,
+    "start": 2499.23,
+    "end": 2516.51
+  },
+  {
+    "sort": 19,
+    "col": "硬件算力",
+    "title": "2027 年 AI 芯片出货还要两位数增长，但真正的瓶颈换成了「怎么给热卡散热」",
+    "paraIndex": 4,
+    "start": 2516.51,
+    "end": 2528.2
+  },
+  {
+    "sort": 19,
+    "col": "硬件算力",
+    "title": "2027 年 AI 芯片出货还要两位数增长，但真正的瓶颈换成了「怎么给热卡散热」",
+    "paraIndex": 5,
+    "start": 2528.2,
+    "end": 2543.96
+  },
+  {
+    "sort": 32,
+    "col": "AI教育",
+    "title": "「课堂上教师必须留在人环里」不是情怀，是一道还没被绕过去的技术底线",
+    "paraIndex": 0,
+    "start": 2551.58,
+    "end": 2573.28
+  },
+  {
+    "sort": 32,
+    "col": "AI教育",
+    "title": "「课堂上教师必须留在人环里」不是情怀，是一道还没被绕过去的技术底线",
+    "paraIndex": 1,
+    "start": 2573.28,
+    "end": 2588.84
+  },
+  {
+    "sort": 32,
+    "col": "AI教育",
+    "title": "「课堂上教师必须留在人环里」不是情怀，是一道还没被绕过去的技术底线",
+    "paraIndex": 2,
+    "start": 2588.84,
+    "end": 2613.36
+  },
+  {
+    "sort": 32,
+    "col": "AI教育",
+    "title": "「课堂上教师必须留在人环里」不是情怀，是一道还没被绕过去的技术底线",
+    "paraIndex": 3,
+    "start": 2613.36,
+    "end": 2635.05
+  },
+  {
+    "sort": 32,
+    "col": "AI教育",
+    "title": "「课堂上教师必须留在人环里」不是情怀，是一道还没被绕过去的技术底线",
+    "paraIndex": 4,
+    "start": 2635.05,
+    "end": 2649.96
+  }
+]
